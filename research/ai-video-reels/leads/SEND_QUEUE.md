@@ -1523,3 +1523,77 @@ Rules for this table: wave B does **not** go on Thu 19 (that day is wave A's); a
 - **Recommendation (the owner decides):** don't send THATCH alone on Thanksgiving eve; fold wave B into **Wed 2 Dec**, gate 15:00 Israel. A "send #Q-17" by 15:00 Israel today would still send it at 19:10 Israel (09:10 PST).
 - **Black Friday pause: Thu 26 – Mon 30 Nov.** No cold DMs.
 - **Packs for Tue 1 Dec (wave A) and Wed 2 Dec (wave B) are built Mon 30 Nov** after a full live re-check (sale-scan, Chromium homepage + product pages, Ad Library by Page ID). Same Israel slots; the `zoneinfo` labels on 1–2 Dec match 24–25 Nov (THATCH 19:10 Israel = 09:10 PST on 2 Dec too).
+
+## 34. Pack build for Tue 1 Dec (wave A) and Wed 2 Dec (wave B) (Mon 30 Nov, Cyber Monday, ~05:50–07:10 UTC = 07:50–09:10 Israel; full live re-check) + fallbacks and the re-check cadence
+**Status:** no owner approval (silent since 10-12, **49 days**). Tue 24 (A) and Wed 25 (B) passed with no approval, then the Black Friday pause (Thu 26 – Mon 30). Per §32/§33 the waves roll to **Tue 1 (A) / Wed 2 (B)** on new packs:
+- `SEND_PACK_2026-12-01.md`, `SEND_PACK_2026-12-02.md` and the checklist `SEND_DAY_CHECKLIST_2026-12-01.md`.
+- The 11-24 / 11-25 packs and the 11-24 checklist are marked superseded on line 1.
+- Nothing sent, nothing posted; $0.
+
+**Tools:**
+- `products_check.py --sale-scan` on every product either wave names (19 brands, 05:50–05:53 UTC), plus product JSON for per-variant prices (Little Beast, Saranoni XXL) and a BFCM tag count over LAKE's feed (534 of 545).
+- Every homepage **and every named product page** rendered in Chromium (`/opt/pw-browsers/chromium-1243/chrome-linux64/chrome` via `executable_path`; no `playwright install`): 19 homepages + 34 product pages (plus Brackish's Makers Monday post), text grepped for code / % off / sale / end-date wording; KREWE's ticker elements measured (still 0×0).
+- Collection feeds behind the homepage sale, holiday and gift links (membership + markdown count) for Dana Rebecca, KREWE, Brackish, Kinn, Little Beast, Printfresh, THATCH, Alexis, Saranoni, Vosges, Legendary, Hawkins, STONE AND STRAND.
+- `ad_library.py --json … page <id>` for all 19 Pages by dossier Page ID, one Page per call, 50 s apart (05:50–06:46 UTC), then one retry pass at the same spacing for the two Pages that didn't read cleanly (Equator, Vosges; 06:47–06:53).
+- Local times printed by Python `zoneinfo` for 2026-12-01 / -02 (Israel → local → Israel, every label inside 08:00–09:59 local, and the ≥15-min gaps asserted); the same offsets hold on 3 and 9 Dec.
+- DM texts in both packs checked by script against §4: **2 of 2 identical** (Q-8, Q-17). Skipped DMs are not copied into the packs.
+
+**The two rules this week:** the strict rule (named product marked down, in a homepage-linked sale list, or any sitewide / checkout discount or code → skip; a sale "ending today" is still live today), and the dated-sale rule (LESSONS 2026-10-26: a brand whose dated sale ends on the send day or the day before moves past that day). For Tue 1 the blocking end date is **Mon 30 Nov**; for Wed 2 it is **Tue 1 Dec**.
+
+**Wave A, Tue 1 (gate 14:00 Israel = 12:00 UTC): 1 in, 10 out. No text changed.**
+
+| Israel | DM | Local (tzdata) | Verdict | 30 Nov read |
+|---|---|---|---|---|
+| 15:05 | Q-1 LAKE | 08:05 EST | ❌ skip | "25% off sitewide ends Monday"; "25% OFF AT CHECKOUT" on the Tour page; still tagged `25%bfcm2026` (534 of 545). Ends the day before |
+| 15:20 | Q-2 Printfresh | 08:20 EST | ❌ skip | Bandanas back at $28 (1/2), but "Sale on Sale" + "25% off with code CHEER" on both product pages; in `sale-styles` (147); ads "through 11/30" |
+| 15:35 | Q-5 Little Beast | 08:35 EST | ❌ **skip (new)** | "THE BIG LITTLE BEAST SALE IS HERE"; **PBJ $38.40 / OG $31.20 vs $48** (XXL $24), tagged `final sale`, in `sales-galore` (169) |
+| 15:50 | Q-8 Brackish | 08:50 EST | ✅ **in** (flag) | Ties 1/1 $225; no sale list, all linked lists 0 marked down; "Makers Monday" (11/30) is a no-discount partner event; Ad Library newest 11/24 |
+| 16:05 | Q-9 Cuddle Clones | 09:05 EST | ❌ out | 25 % off PJs **and wrapping paper**; "Offer ends Monday, November 30, 2:59 AM Eastern" |
+| 16:20 | Q-7 Dana Rebecca | 08:20 CST | ❌ **moved (dated sale)** | Products clean, outside `final-farewell` (62); "SALE ON SALE" banner unchanged; **ads "ends 11/30" ×5 (11/23)**: the day before |
+| 16:35 | Q-6 Sunday Citizen | 09:35 EST | ❌ skip | "CYBER MONDAY 40% OFF Sitewide"; Ciel Lounge Chair $600 (25 %) |
+| 16:50 | Q-11 KREWE | 08:50 CST / 09:50 EST | ❌ **moved (sale ending)** | MUSE ×2 1/1 $335 clean, ticker 0×0; **new visible "BLACK FRIDAY SALE: ENDING SOON"** + `black-friday-cyber-monday` (34, all marked down, no MUSE); ad "last chance" (11/25). Ends today or Tue [inf] |
+| 18:05 | Q-3 Dandelion | 08:05 PST | ❌ out | Maya Mountain 70 % and 85 % both 0/1; no sale |
+| 18:20 | Q-4 The Foggy Dog | 08:20 PST | ❌ out | "20% OFF EVERYTHING, Use Code: BARKFRIDAY"; collar $52 vs $58 |
+| 18:50 | Q-10 Kinn | 08:50 PST | ❌ **moved (stock + dated promo)** | **Pegasus Dream Pendant Necklace 0/8, waitlist**; Swan 8/8; GWP "LAST CHANCE … FINAL HOURS", ad "ends 11/30" (11/24) |
+
+**Wave B, Wed 2 (gate 15:00 Israel = 13:00 UTC): 0 in, 1 conditional, 7 out. No text changed.**
+
+| Israel | DM | Local (tzdata) | Verdict | 30 Nov read |
+|---|---|---|---|---|
+| 16:00 | Q-16 STONE AND STRAND | 09:00 EST | ❌ skip | "20% OFF: FINAL BLACK FRIDAY SITEWIDE SALE"; both yellow-gold necklaces **back in stock** but in `black-friday` (1,722) |
+| 16:15 | Q-19 Alexis Bittar | 09:15 EST | ❌ **out (stock)** | **Chocolate clutch 0/1**; "30% off Full-Price Styles through 11.30 … at checkout"; "Vault Sale Ends Soon! Extra 20% Off All Sale Styles" |
+| 16:45 | Q-12 Hawkins (optional) | 09:45 EST | ❌ out | **Both Colorstory 0/1**; "20% OFF EVERYTHING … AT CHECKOUT"; Pleat in `black-friday-sale` (826) |
+| 17:15 | Q-18 Vosges | 09:15 CST | ❌ skip (+ hold) | "20% OFF SITEWIDE", no code needed; Snowbound in `holiday-sale` (120); Ad Library 9 active, newest 10/28: 21-day hold trips |
+| 17:30 | Q-15 Saranoni | 08:30 MST | ❌ moved | "25% OFF EVERYTHING · Code FRIDAY25 · NOV 19 – DEC 1" (ends the day before); **XXL Flax out of stock** |
+| 18:40 | Q-13 Legendary | 08:40 PST | ❌ skip (**hold lifted**) | Ad Library newest **11/25**, 4 cards ≤30 d: hold lifted. But "BLACK FRIDAY IS HERE: 10% OFF + FREE SHIPPING ON $120+"; donuts in `deals` (26) |
+| 18:55 | Q-14 Equator | 08:55 PST | ❌ skip | "20% off sitewide* … code: BLACKFRIDAY" on homepage and both product pages |
+| 19:10 | Q-17 THATCH | 09:10 PST | ⚠ **conditional** | Charms $115 21/21, 20/20, outside `all-sale` (79); **"25% OFF EVERYTHING THRU MONDAY"** live today. Ends 2 days before Wed 2: goes only if the Wed 2 re-check shows it gone. Ad Library newest 11/27 |
+
+**Ad Library: healthy (unlike 11-23).**
+- 18 of 19 Pages rendered on the first pass; Equator rendered nothing and was read on its one retry (137 active, newest 11/23). Vosges read 9 active on both passes. **No Page is unknown**, so no Ad Library gate condition this week. Little Beast, THATCH and Cuddle Clones read on one load (counts unconfirmed).
+- Read (active US): Dana Rebecca 457 · Little Beast 63 · Brackish 85 · KREWE 24 · Kinn 78 · THATCH 7 · Legendary 21 · Vosges 9 · Equator 137 · Alexis 101 · LAKE 31 · Printfresh 208 · Sunday Citizen 522 · Cuddle Clones 182 · Dandelion 88 · Foggy 320 · Hawkins 109 · Saranoni 281 · STONE AND STRAND 17.
+- **Holds:** wave A none (newest cards 11/11–11/29, all on or after 11/10). **Legendary's hold is lifted** (newest 11/25, 4 cards in 30 d). **Vosges's hold trips** for Wed 2 (newest 10/28, 0 cards in 30 d; 83 → 9 active since 11-23), on top of its sitewide skip.
+- **Dated phrases (≤21 d cards):** Dana Rebecca "ends 11/30" ×5 (11/23); Kinn "ends 11/30" ×1 (11/24); Alexis "ends 11/30" ×7 (11/27); LAKE "ends monday" ×4 (11/28); Printfresh "through 11/30" ×2 and "last chance" ×4 (11/25); KREWE "last chance" ×1 (11/25); STONE AND STRAND "last call" ×1 (11/21).
+- The video-filter column reads normally again (e.g. Dana Rebecca 274, Sunday Citizen 284).
+
+**"Nearly every DM out" (1 + 0 of 19 clean).** The packs are still built (the dates are set and the owner may approve), but both recommend not sending a lone DM: wave A → Thu 3, wave B → Wed 9.
+
+**Fallbacks (one wave per day; LESSONS 2026-10-16 / 10-19 / 10-26):**
+- **If wave A misses Tue 1 → Thu 3 Dec** (gate 14:00 Israel = 12:00 UTC), same Israel slots, after a send-morning re-check of all 11; no new pack unless a text, product or slot changes. **Why Thu 3 and not Tue 8:**
+  - LESSONS 2026-10-19: a missed wave rolls to the **next** free Tue–Thu slot, never a week later; Wed 2 is wave B's, so the next free slot is Thu 3.
+  - The dated-sale rule works *for* Thu 3: every sale that ended Mon 30 (LAKE, Printfresh, Dana Rebecca's ads, Kinn's GWP, Cuddle Clones; KREWE's "ending soon" if it ends by Tue 1) is then 2–3 days past. Tue 1 is the one day this week those brands are all blocked; Thu 3 is the first day up to five more DMs can be clean.
+  - Risk: "Cyber Week" extensions. The Thu 3 morning re-check applies the strict rule again; anything still on stays out.
+  - If Thu 3 also passes unapproved → Tue 8 Dec, on a new pack built Mon 7 Dec.
+- **If wave B misses Wed 2 → Wed 9 Dec** (gate 15:00 Israel = 13:00 UTC), on a new pack built Mon 7 Dec. **Why Wed 9 and not Thu 3:**
+  - Thu 3 is wave A's fallback, and never two waves on one day.
+  - Wave B has nothing clean today: only THATCH is conditional. Every other wave B brand has an undated Black Friday offer, a sale ending Tue 1 (Saranoni) or a named product out of stock (Alexis, Hawkins, Saranoni Flax). A week gives those a real chance to clear; Thu 3 would not.
+  - One exception: if wave A is approved and goes on Tue 1, Thu 3 is free, and a "send wave B" for Thu 3 may use the same Israel slots after a re-check. The default stays Wed 9.
+- On 3 and 9 Dec `zoneinfo` gives the same offsets as 1–2 Dec (Israel UTC+2; EST −7 h, CST −8 h, MST −9 h, PST −10 h): the local labels are identical.
+
+**Re-check cadence (recommendation; the owner decides): drop to weekly.** In 49 days of silence, about 25 daily runs and 10 packs produced 0 approvals; every pack expired. Daily re-checks between gates don't change what the owner sees, and the degraded Ad Library session of 11-23 (10 of 19 Pages unread) shows the cost of reading 19 Pages every few days [inf]. Proposal:
+- **One full re-check + pack build per week** (Monday), for that week's Tue (A) / Wed (B), and a light **send-morning re-check only on a gate morning** (Tue / Wed, and Thu 3 this week).
+- **No re-checks on the days in between**; the daily note shrinks to the scoreboard plus anything new from the owner.
+- The moment the owner replies, go back to daily.
+- This is better than every-other-day: the packs are built around fixed weekly gates, so an every-other-day check either duplicates the Monday build or lands on a non-gate day.
+
+**Blockers (unchanged):** owner approval; site not live (no links); `{BUSINESS_ADDRESS}` placeholder (no emails); Printfresh handle (c); Dandelion "gift set only"; new: Kinn Pegasus swap to the diamond version (owner's call), Alexis Chocolate and Saranoni Flax restocks.
