@@ -1597,3 +1597,14 @@ Rules for this table: wave B does **not** go on Thu 19 (that day is wave A's); a
 - This is better than every-other-day: the packs are built around fixed weekly gates, so an every-other-day check either duplicates the Monday build or lands on a non-gate day.
 
 **Blockers (unchanged):** owner approval; site not live (no links); `{BUSINESS_ADDRESS}` placeholder (no emails); Printfresh handle (c); Dandelion "gift set only"; new: Kinn Pegasus swap to the diamond version (owner's call), Alexis Chocolate and Saranoni Flax restocks.
+
+## 35. Owner reply, Mon 30 Nov: "מאושר" (approved). First owner message since 10-12 (49 days)
+**What was approved:** the reply came right after the chat summary that recommended (a) no single-DM send on Tue 1, (b) **wave A on Thu 3 Dec** (same Israel slots 15:05–18:50, gate 14:00), (c) wave B on Wed 9 Dec. We read "מאושר" as approval of that plan and of sending wave A on Thu 3, **subject to the strict send-morning re-check**. It does not approve any text change, any email (`{BUSINESS_ADDRESS}` is still a placeholder), or the other open decisions.
+
+**What changes:**
+- Tue 1 Dec: no send (Brackish isn't sent alone). The light re-check still runs and is noted here.
+- **Thu 3 Dec, ~07:50 Israel:** full strict re-check of all 11 wave-A DMs (homepage + named product page in Chromium, `--sale-scan`, collection feeds, Ad Library by Page ID). Output: `SEND_PACK_2026-12-03.md` with the final in/out list, sent to the owner in chat before the 14:00 gate. **Only DMs that pass the re-check go out.** The owner sends each one by hand from @studio.vxo.otto. No agent sends, follows, likes or comments.
+- Wave B: Wed 9 Dec on a pack built Mon 7 Dec (or Thu 3 if wave A goes on Tue 1, which it won't).
+- Cadence: the owner replied, so the routine stays **daily** (the weekly option in §34 lapses).
+
+**Still open (asked in chat):** is the VXO site live? The §4 header says "do not send until site is live", and the account bio link must work. Also open: Printfresh handle, Kinn's $1,200 diamond Pegasus variant, Dandelion gift-set-only, Saranoni strict/loose, postal address for emails. Until the site is confirmed live, the Thu 3 pack carries "site live?" as a gate condition.
