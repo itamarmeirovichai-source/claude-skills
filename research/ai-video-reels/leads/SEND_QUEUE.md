@@ -1608,3 +1608,43 @@ Rules for this table: wave B does **not** go on Thu 19 (that day is wave A's); a
 - Cadence: the owner replied, so the routine stays **daily** (the weekly option in §34 lapses).
 
 **Still open (asked in chat):** is the VXO site live? The §4 header says "do not send until site is live", and the account bio link must work. Also open: Printfresh handle, Kinn's $1,200 diamond Pegasus variant, Dandelion gift-set-only, Saranoni strict/loose, postal address for emails. Until the site is confirmed live, the Thu 3 pack carries "site live?" as a gate condition.
+
+## 36. Light re-check, Tue 1 Dec (~05:49–05:55 UTC = 07:49–07:55 Israel): provisional forecast for wave A on Thu 3 + site status
+**Status:** owner approved the §35 plan on 11-30 ("מאושר"). **No send today** (Brackish isn't sent alone). Wave A goes **Thu 3 Dec** (gate 14:00 Israel = 12:00 UTC, same slots 15:05–18:50) after the strict send-morning re-check; wave B Wed 9 Dec. Nothing sent, nothing posted; $0. No DM text changed. No Ad Library today (Thursday's check reads it).
+
+**Tools:**
+- `products_check.py --sale-scan` on every product the 11 wave-A DMs name (05:49 UTC).
+- Chromium (`/opt/pw-browsers/chromium-1243/chrome-linux64/chrome` via `executable_path`; no `playwright install`): 11 homepages + 20 named product pages (05:50–05:52 UTC), text grepped for code / % off / sale / end-date wording. A second pass kept the full text of LAKE's Tour page and the Printfresh, KREWE, Dana Rebecca and Sunday Citizen homepages.
+
+**The rules for Thu 3:** the strict rule (named product marked down, in a homepage-linked sale list, or any sitewide / checkout discount or code → skip), and the dated-sale rule (a sale ending on the send day or the day before blocks it: for Thu 3 that is **Wed 2 or Thu 3**). A sale that ended Mon 30 or Tue 1 no longer blocks Thu 3.
+
+**Cyber Week extensions seen today (Tue 1):** LAKE ("ends Monday" → "25% off sitewide ends tonight"), Cuddle Clones (Mon 30 2:59 AM ET → "Ends Tuesday, December 1, 2:59 AM Eastern"), The Foggy Dog (BARKFRIDAY countdown ending ~08:00 UTC Tue 1, i.e. midnight PT), Sunday Citizen (still "CYBER MONDAY 40% OFF Sitewide"), Printfresh (code CHEER still live; ads said "through 11/30"), Dana Rebecca ("FINAL HOURS TO SAVE UP TO 50% OFF"), KREWE (still "BLACK FRIDAY SALE: ENDING SOON"), Kinn (GWP "FINAL HOURS").
+
+**Wave A, Thu 3: provisional forecast (PROVISIONAL; Thursday's full check decides).**
+
+| Israel | DM | 1 Dec read | Provisional for Thu 3 |
+|---|---|---|---|
+| 15:05 | Q-1 LAKE | "25% off sitewide ends tonight" (Tue 1) on homepage and Tour page ("25% OFF ENDS TONIGHT"); Tour set $268 **3/5** (XS, S out; the DM names no size); still tagged `25%bfcm2026` / `bfcm-sale-2026`; "New Arrival" badge on; `final-sale` (211) and `sale-favorites` (66) linked, Tour set in neither | ⚠ **possible**: ends Tue 1, so the dated rule doesn't block Thu. In only if the banner is gone and the BFCM tags are off the Tour set (the tag was a skip reason on 11-23) |
+| 15:20 | Q-2 Printfresh | Both bandanas $28, 1/2 (L out), outside `last-chance-sale` (770), `satin-sale`, `womens-apparel-sale`; but "Use Code CHEER" on the homepage and "25% off with code CHEER" / "$21 with code CHEER" on both product pages, no end date | ❌ **likely out**: in only if CHEER is gone from homepage and both product pages |
+| 15:35 | Q-5 Little Beast | **PBJ / OG $24 (50 % off; OG 35–50 % per variant)**, 7/7, "Sale price" + final-sale pop-up on both pages, `sales-galore` (130) linked; extra code XXLPLUSONLY | ❌ **out** |
+| 15:50 | Q-8 Brackish | Edisto / Rice Slim 1/1 $225, no compare-at; no sale list; homepage only shipping deadlines and gift guide; no code on product pages | ✅ **likely in** |
+| 16:05 | Q-9 Cuddle Clones | "Black Friday Deals are Live ● 25% off PJs"; **wrapping paper $21.75 (25 %)**, PJs 25 % off; countdown "Ends Tuesday, December 1, 2:59 AM Eastern" (extended a day) | ❌ **likely out**: the pajama 25 % has run since October; in only if PJs and paper are back at full price and no deal banner |
+| 16:20 | Q-7 Dana Rebecca | Bracelet 3/3 $2,795, charm 24/24 $495, no compare-at, no sale list linked; **"FINAL HOURS TO SAVE UP TO 50% OFF \| SHOP SALE ON SALE"** on homepage and both product pages | ⚠ **possible**: "final hours" on Tue 1 reads as ending Tue 1 [inf]. In if the banner is gone Thu and no newer card dates a sale to Wed 2 / Thu 3 |
+| 16:35 | Q-6 Sunday Citizen | Still **"CYBER MONDAY 40% OFF Sitewide"** on Tue 1; Ciel Lounge Chair $600 (25 % off), 6/8; love seat 2/2 $1,800 | ❌ **likely out** |
+| 16:50 | Q-11 KREWE | MUSE ×2 1/1 $335, no compare-at, outside `black-friday-cyber-monday` (34); still **"BLACK FRIDAY SALE: ENDING SOON"** on homepage and both MUSE pages | ⚠ **at risk**: if the sale ends Wed 2 the dated rule blocks Thu 3. In only if Wed's run already sees it gone (ended ≤ Tue 1) |
+| 18:05 | Q-3 Dandelion | Maya Mountain 70 % and 85 % both 0/1 ("SOLD OUT"); 70 % gift set 1/1 $42; no sale | ❌ **out** (stock), unless a restock or the owner's "gift set only" |
+| 18:20 | Q-4 The Foggy Dog | "20% OFF EVERYTHING ends in 2h 7m · Code BARKFRIDAY" (ends ~08:00 UTC Tue 1); **collar $52 vs $58** (10 %); `sale` (116) linked | ❌ **likely out**: the code ends Tue 1, but the collar markdown stays; in only if it's back at $58 |
+| 18:50 | Q-10 Kinn | **Pegasus Dream Pendant Necklace 0/8 (waitlist)**, and **the $1,200 diamond version is now 0/8 too**; Swan 8/8 $1,040; "FINAL HOURS — $111 gift card on $500+" | ❌ **out** (stock), unless Pegasus restocks. The diamond-swap question is moot (also out); the only in-stock Pegasus pieces are the chain-less pendant $720 and the signet rings |
+
+**Forecast for Thu 3: 1 likely in (Brackish), 3 possible (LAKE, Dana Rebecca, KREWE), 7 likely out.** Expect **1–4 DMs**. If only Brackish clears, the §34 logic applies again (the owner decides whether one DM goes alone).
+
+**Wed 2 (tomorrow's daily run):** re-read only the LAKE, Dana Rebecca and KREWE homepages. A banner gone on Wed morning means the sale ended Tue 1 and the dated rule clears Thu 3; a banner still up on Wed means it ends Wed 2 at the earliest, which blocks Thu 3.
+
+**Site status (gate condition for Thu 3): NOT LIVE.**
+- The repo's domain is `vxo.studio` (`site/src/data/site.json`; `site/DEPLOY_OWNER.md` step 2; fallback `vxostudio.com`).
+- 1 Dec 05:5x UTC: `vxo.studio` → **NXDOMAIN** (Google DNS `Status: 3`, the `.studio` SOA in the authority section), and `www.vxo.studio` doesn't resolve either. `vxostudio.com` → **NXDOMAIN**. HTTPS fetch fails (no host). The domain is not registered or has no DNS.
+- `studio-site.pages.dev` (the project name the deploy guide suggests) answers 200, but it is **someone else's site** (title "Studio - studio.paulcoops.com"), not ours. When the owner creates the Pages project, the name must differ or Cloudflare will add a suffix.
+- No Cloudflare token was used. The peakform preview was not opened or sent anywhere. Instagram was not opened (no login), so the bio itself is unchecked; per `OWNER_KIT.md` the bio link should be **empty** until `vxo.studio` is live.
+- **What this means for Thu 3:** the §4 header still says "do not send until site is live". The DMs carry no link, so the owner must decide: (a) send Thu 3 with an empty bio link (the DMs stand on their own), or (b) hold until the site is up. Asked in the daily note; without an answer the Thu 3 pack carries it as an open gate condition.
+
+**Blockers:** site not live (above, owner's call for Thu 3); `{BUSINESS_ADDRESS}` placeholder (no emails); Printfresh handle (c); Dandelion "gift set only"; Kinn Pegasus restock (diamond swap now moot); Saranoni strict/loose (wave B).
