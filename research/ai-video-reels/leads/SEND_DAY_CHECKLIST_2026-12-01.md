@@ -1,3 +1,5 @@
+> **SUPERSEDED 2026-12-03** by `SEND_PACK_2026-12-03.md` (wave A, Thu 3 Dec; its send table is the checklist). Expired unsent; do not use.
+
 # ימי שליחה · שלישי 1.12 (גל A) ורביעי 2.12 (גל B) · צ'קליסט לבעלים
 
 ## ⛔ ONLY IF THE OWNER APPROVES SENDING
