@@ -1708,3 +1708,65 @@ Rules for this table: wave B does **not** go on Thu 19 (that day is wave A's); a
 - (b) **`vxo.studio` live, OR the owner's explicit OK to send without the site.** The §4 header still says "do not send until site is live". Without (b), nothing goes, whatever the re-check says. The Mon 7 build re-reads DNS and prints the result at the top of each pack.
 
 **Open owner decisions (unchanged):** site / send-without-site; LAKE leftover BFCM tags (§37); Printfresh handle (default @printfresh); Kinn chain-less Pegasus swap; Dandelion "gift set only"; Saranoni strict/loose; `{BUSINESS_ADDRESS}` (no emails).
+
+## 39. Pack build for Tue 8 Dec (wave A) and Wed 9 Dec (wave B) (Mon 7 Dec, ~05:49–07:00 UTC = 07:49–09:00 Israel; full strict live re-check of all 19)
+**Status:** the owner's last message is still 11-30 ("מאושר", the plan, §35); no per-day gate OK since. Per §38 the waves are **Tue 8 (A)** and **Wed 9 (B)** on new packs:
+- `SEND_PACK_2026-12-08.md` (wave A), `SEND_PACK_2026-12-09.md` (wave B) and the Hebrew checklist `SEND_DAY_CHECKLIST_2026-12-08.md`.
+- `SEND_PACK_2026-12-03.md` is marked superseded on line 1.
+- Nothing sent, nothing posted, no login; $0. No DM text changed (§4 untouched).
+
+**Gate conditions in both packs (both must hold for each DM):** (a) the owner's "go" by the gate hour (Tue 8 14:00 Israel = 12:00 UTC; Wed 9 15:00 Israel = 13:00 UTC); (b) `vxo.studio` live **or** the owner's explicit OK to send without the site. **Site: NOT LIVE.** Google DNS JSON at 05:49 UTC: `vxo.studio`, `www.vxo.studio` and `vxostudio.com` all `Status: 3` (NXDOMAIN; `.studio` / `.com` SOA in the authority section). Plus one Ad Library gate condition: Q-17 THATCH (below).
+
+**Tools (log):**
+- Google DNS JSON (`dns.google/resolve`) for the three site names, 05:49 UTC.
+- `products_check.py --sale-scan --limit 12` on every product the 19 DMs name, 19 brand calls (05:49–05:50 UTC), plus 2 follow-up checker calls (Equator "ecuador" / "la"; STONE AND STRAND "tennis necklace") after 0-match results (LESSONS 2026-10-16: never read 0 matches as "gone" without a handle check).
+- Product JSON (`/products/<handle>.js`) for per-variant prices and full tags: Printfresh (Holiday Hens), Brackish (Edisto), STONE AND STRAND (2), THATCH (Coconut), Vosges (Perfect Gift), Legendary (Maple), Saranoni (XL & XXL), Alexis (2 clutches).
+- Redirect checks of STONE AND STRAND's two old necklace handles (both 200 → merged listings) and Equator's `ecuador-la-marquesa` guess (404); Equator site search (`/search/suggest.json`) for "marquesa", "la marquesa", "ecuador" (no La Marquesa); STONE AND STRAND `pages/promotional-exclusions` (coupon policy, no offer); Legendary `collections/deals` feed (0 products).
+- Chromium (`/opt/pw-browsers/chromium-1243/chrome-linux64/chrome` via `executable_path`; no `playwright install`; only the `playwright` Python package was pip-installed): **19 homepages + 38 named product pages** (05:51–05:54 UTC), body text grepped for code / % off / sale / end-date wording, and every homepage's `/collections/` and `/pages/` links collected.
+- Collection feeds behind the homepage sale, deal, holiday, gift, stocking, last-chance and best-seller links: **165 feeds over 18 brands** (Legendary links none), membership of every named handle + markdown count.
+- `ad_library.py --chrome … --json … page <id>` for all 19 Pages by dossier Page ID, **one Page per call, 50 s apart** (05:49–06:44 UTC), then **one retry** at the same spacing for the 4 Pages whose cards didn't render (Printfresh, THATCH, Little Beast, Dandelion; 06:45–06:56 UTC).
+- Local times printed by Python `zoneinfo` for 2026-12-08 / -09 from the Israel slots (Israel → local → Israel asserted, every label inside 08:00–09:59 local, gaps ≥15 min in Israel time asserted). On 8–9 Dec: Israel UTC+2; EST −7 h, CST −8 h, MST −9 h, PST −10 h.
+- DM texts in both packs checked by script against §4 (re-extracted at check time): **6 of 6 byte-identical** (Q-2, Q-8; Q-16, Q-18, Q-13, Q-17). Skipped DMs are not copied into the packs.
+
+**Rules applied:** the strict rule (named product marked down, in a homepage-linked sale list, or any sitewide / checkout discount or code live → skip; "ending today" is live) and the dated-sale rule (a sale ending Mon 7 or Tue 8 blocks Tue 8; Tue 8 or Wed 9 blocks Wed 9). A named product out of stock in one of a DM's two options takes the DM out (as with Alexis on 11-30).
+
+**Wave A, Tue 8 (gate 14:00 Israel = 12:00 UTC): 2 in, 9 out. No text changed.**
+
+| Israel | DM | Local (tzdata) | Verdict | Reason (7 Dec read) |
+|---|---|---|---|---|
+| 15:05 | Q-1 LAKE | 08:05 EST | ❌ skip | No sale wording, no sale list linked; Tour set $268 3/5; **still tagged `25%bfcm2026` / `bfcm-sale-2026`** (SALE-TAG). Owner ruling on leftover tags needed (§37) |
+| 15:20 | Q-2 Printfresh | 08:20 EST | ✅ **in** (flag) | Bandanas $28 = compare-at, 1/2; outside linked `womens-apparel-sale` (68); only GWP $250/$350 + sign-up; no code. Flag: scheduled tag `12.14.26PROMO` (after Tue 8). Ad Library newest 11/29 (read on retry) |
+| 15:35 | Q-5 Little Beast | 08:35 EST | ❌ skip | Onesies $48 7/7, outside `sales-galore` (22); **"USE CODE XXLPLUSONLY … ADDITIONAL 25% OFF ON XXL OR XXXL"** on both pages |
+| 15:50 | Q-8 Brackish | 08:50 EST | ✅ **in** | Ties 1/1 $225; no sale list; 7 linked lists 0 marked down; no promo wording; Ad Library newest 12/04 |
+| 16:05 | Q-9 Cuddle Clones | 09:05 EST | ❌ out | PJs $33.99 and paper $21.75 (25 % off); **"Ends Tuesday, December 8, 2:59 AM Eastern"** (strict + dated) |
+| 16:20 | Q-7 Dana Rebecca | 08:20 CST | ❌ **skip (new)** | Pieces full price, outside `final-farewell` (51); **"UP TO 50% OFF SALE ON SALE \| CODE: SAVEBIG"** on homepage and both pages |
+| 16:35 | Q-6 Sunday Citizen | 09:35 EST | ❌ skip | "UP TO 80% OFF", category % offs; lounge chair $600 (25 %); 21-day hold also trips (newest 11/11) |
+| 16:50 | Q-11 KREWE | 08:50 CST / 09:50 EST | ❌ **out (stock, new)** | **MUSE Sauvage + 18K "Sold Out" (0/1)**; Bronze 1/1 $335; no sale (GWP only) |
+| 18:05 | Q-3 Dandelion | 08:05 PST | ❌ **out (stock, new)** | **Maya Mountain 85 % sold out again**; both 70 % bars 0/1; gift set 1/1 $42 |
+| 18:20 | Q-4 The Foggy Dog | 08:20 PST | ❌ out | Collar $52 vs $58; `sale` (92) and `holiday-shop` (291, 101 marked down, holds the collar) linked |
+| 18:50 | Q-10 Kinn | 08:50 PST | ❌ out (stock) | Pegasus necklace 0/8 (waitlist), diamond 0/8 |
+
+**Wave B, Wed 9 (gate 15:00 Israel = 13:00 UTC): 3 in, 1 conditional, 4 out. No text changed.**
+
+| Israel | DM | Local (tzdata) | Verdict | Reason (7 Dec read) |
+|---|---|---|---|---|
+| 16:00 | Q-16 STONE AND STRAND | 09:00 EST | ✅ **in** (flag) | BF sitewide gone, no promo wording; **listings merged**: old YG handle → "Natural Diamond Unflippable" (Yellow/White Gold) $6,230 (was $6,390 under the old listing, no compare-at), old LAB handle → 3mm LAB $7,330; both 4/4, made to order (ships ~18 Jan); outside `sale` (62). Ad Library newest 12/01 |
+| 16:15 | Q-19 Alexis Bittar | 09:15 EST | ❌ skip (strict + dated) | Both clutches 1/1 $675 (Chocolate back as 6-week pre-order); **"$50 Off Your Full-Price Order of $250+. Ends 12/9. Discount applies automatically at checkout."** + "End of Season Sale … Up to 50% Off Select FW26" |
+| 16:45 | Q-12 Hawkins (optional) | 09:45 EST | ❌ out (stock) | Both Colorstory 0/1; Pleat Bone 0/1 (Peach 1/1 $450); no sitewide; `sale-1` (61) linked, lamps not in it |
+| 17:15 | Q-18 Vosges | 09:15 CST | ✅ **in** (flag) | "20% OFF SITEWIDE" gone; Snowbound $95 / $32 1/1, outside linked `last-chance-haut-chocolat` (14); two non-named calendars marked down on the homepage. **Hold lifted** (newest 12/02, 25 cards ≤30 d; 9 → 30 active) |
+| 17:30 | Q-15 Saranoni | 08:30 MST | ❌ skip | **Code COZYGIFTS (20 % off stocking stuffers)** on homepage + XXL page; XXL in linked `holiday-sale` (20); XXL Flax 0 |
+| 18:40 | Q-13 Legendary Foods | 08:40 PST | ✅ **in** (flag) | BF 10 % gone; `deals` unlinked (0 products); donuts $4.99 2/2; only standing Subscribe & save 10 %. Ad Library newest 11/25 (14 d before Wed 9), 13 active on one load |
+| 18:55 | Q-14 Equator | 08:55 PST | ❌ **out (product gone, new)** | **Ecuador La Marquesa gone** (not in the 145-product feed or site search); office sub $96 vs $120 is the structural bulk price; BLACKFRIDAY gone |
+| 19:10 | Q-17 THATCH | 09:10 PST | ⚠ **conditional (Ad Library)** | 25 % sitewide gone; charms $115 21/21, 20/20, outside `all-sale` (79); only sign-up 10 %. **Ad Library cards unread on both calls**: goes only if the Wed 9 morning read shows a card ≥ 11/18 (or > 2 since 11/09), or on the owner's explicit OK |
+
+**Ad Library: mostly healthy; one Page unread.**
+- First pass: all 19 Pages returned an active count confirmed by two loads (except Legendary, one load). 4 Pages rendered no cards (Printfresh, Little Beast, Dandelion, THATCH). The one retry read Printfresh (newest 11/29), Little Beast (11/20) and Dandelion (12/03); **THATCH stayed unread** (12 active, no cards). No further retries, no workaround.
+- Active (US): LAKE 201 · Printfresh 211 · Little Beast 44 · Brackish 68 · Cuddle Clones 154 · Dana Rebecca 314 · Sunday Citizen 637 · KREWE 53 · Dandelion 215 · Foggy 217 · Kinn 45 · STONE AND STRAND 14 · Alexis 71 · Hawkins 77 · Vosges 30 · Saranoni 115 · Legendary 13 (1 load) · Equator 99 · THATCH 12.
+- **Holds:** none for any DM that goes, except THATCH unknown. **Vosges's hold (11-30) is lifted.** Sunday Citizen trips the hold for Tue 8 (newest 11/11, 1 card in 30 days), on top of its sitewide skip.
+- **Dated phrases: none** on any Page read. The dated end lines this week are on the brands' own sites (Cuddle Clones "Ends Tuesday, December 8"; Alexis "Ends 12/9").
+
+**Against Thu 3 (§37):** Printfresh and Brackish stay in; Dana Rebecca drops (new SAVEBIG code), KREWE drops (Sauvage sold out), Dandelion drops (85 % sold out again). In wave B, STONE AND STRAND, Vosges, Legendary and THATCH all ended their Black Friday offers since 11-30.
+
+**Fallbacks (one wave per day; LESSONS 2026-10-16 / 10-19 / 10-26):** wave A misses Tue 8 → **Thu 10 Dec** (same Israel slots, gate 14:00, send-morning re-check of all 11; Q-7 / Q-11 / Q-3 may return if the code ends or stock returns). Wave B misses Wed 9 → **Tue 15 Dec** on a pack built Mon 14 (Thu 10 is wave A's). After Thu 10 the holiday ship cut-offs (~14–18 Dec [inf]) make every gift angle need a re-read before a further roll. A light send-morning re-check runs on each gate morning (Tue 8 for wave A; Wed 9 for wave B, including THATCH's Ad Library Page).
+
+**Open owner decisions:** (a) "go" per day; (b) site / send-without-site; LAKE leftover BFCM tags; Printfresh handle (default @printfresh); Dandelion "gift set only" (now the only Maya-free option); Kinn chain-less Pegasus swap; **new:** Equator's La Marquesa replacement (a text change, owner's call); `{BUSINESS_ADDRESS}` (no emails).
