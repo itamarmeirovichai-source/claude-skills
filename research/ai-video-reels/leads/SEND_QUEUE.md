@@ -1833,3 +1833,30 @@ Rules for this table: wave B does **not** go on Thu 19 (that day is wave A's); a
 - **Owner silence:** 10 days since 11-30. Three wave days (Thu 3, Tue 8, Wed 9) have passed without a gate OK.
 
 **Open owner decisions (unchanged):** (a) "go" per day; (b) site / send-without-site; LAKE leftover BFCM tags; Printfresh handle (default @printfresh); Dandelion "gift set only"; Kinn chain-less Pegasus swap; Equator La Marquesa replacement; Saranoni strict/loose; `{BUSINESS_ADDRESS}` (no emails).
+
+## 43. Mon 14 build missed; holiday pause until Mon 4 Jan (Tue 15 Dec)
+**What happened:** the Mon 14 daily trigger reached this session only on Tue 15 at 05:50 UTC, together with Tuesday's trigger. So the Mon 14 full re-check and pack build never ran, and no pack exists for Tue 15 (wave B) or Wed 16 (wave A). Nothing was sent, nothing posted; $0. The owner has been silent since 11-30 (15 days). No per-day gate OK has been given on any of the six wave days since (Thu 3, Tue 8, Wed 9, Thu 10, Tue 15, Wed 16).
+
+**Decision (reversible; the owner can override with one word):** pause the weekly pack-build and send-morning cycle until **Mon 4 Jan 2027**. Reasons:
+1. Holiday ship cut-offs land ~14–18 Dec [inf]. After that, the gift angles in most DMs (Q-2, Q-3, Q-7, Q-11, Q-18, Q-13) go stale. Brands are also in the post-holiday lull until early January.
+2. Each full build costs a large share of the usage budget. Rate limits have already cut two runs (Wed 2, Fri 4), and every pack so far expired unsent for lack of a gate OK.
+3. Packs expire with their date (LESSONS 2026-10-16), so a pack built without an owner reply is wasted work.
+
+**During the pause:**
+- Daily notes stay minimal.
+- No live re-checks and no Ad Library reads.
+- The 19 queued DM texts in §4 are unchanged and stay queued.
+
+**Restart triggers:**
+- (a) The owner says "go" or otherwise replies. A fresh full build then runs the next weekday morning for the next Tue/Wed.
+- (b) Mon 4 Jan 2027. A full build runs for Tue 5 (wave A) / Wed 6 (wave B). Every DM's holiday or gift angle is re-read first, and any line that no longer fits goes to the owner as a proposed text change. Nothing is edited silently.
+
+**Open owner decisions (unchanged):**
+- (a) "go" per day.
+- (b) Site / send-without-site. vxo.studio was still NXDOMAIN on Thu 10.
+- LAKE's leftover BFCM tags.
+- Printfresh handle.
+- Dandelion "gift set only".
+- Kinn Pegasus swap.
+- Equator La Marquesa replacement.
+- A postal address before any email.
