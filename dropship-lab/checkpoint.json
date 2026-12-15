@@ -1,0 +1,83 @@
+{
+  "project": "dropship-lab",
+  "run": 1,
+  "date": "2026-12-15",
+  "state": "RESEARCH_COMPLETE_NO_LAUNCH",
+  "scope": {
+    "market": "US (provisional)",
+    "currency": "USD",
+    "timezone": "America/New_York",
+    "categories": "ordinary non-regulated consumer goods only",
+    "authorized_spend_usd": 0
+  },
+  "owner_decisions": {
+    "entity_jurisdiction": "UNKNOWN",
+    "owner_contact": "UNKNOWN",
+    "budgets": "UNSET (=0)",
+    "product_selection": "none",
+    "pending": "D7: option A/B/C (file 01)"
+  },
+  "input_versions_sha256_16": {
+    "evidence/official_sources.md": "797a13adc86d3e67",
+    "evidence/products_A.md": "0d51efd3ad97fcd0",
+    "evidence/products_B.md": "943b8f01860cd750",
+    "evidence/products_C.md": "df2b1dbdcb0eb702",
+    "evidence/videos.md": "fcbf3c6b3ee124c6",
+    "model/economics_inputs.csv": "3b7c913204008d17"
+  },
+  "evidence_ids": [
+    "V01-V08 (companion/metadata)",
+    "S01-S09",
+    "M01",
+    "FR 2026-12669/12670 de minimis",
+    "Shopify pricing 2026-12-15",
+    "products_A/B/C evidence files"
+  ],
+  "verdicts": {
+    "P01": "REJECT",
+    "P02": "REJECT",
+    "P03": "REJECT",
+    "P04": "REJECT",
+    "P05": "REJECT",
+    "P06": "REJECT",
+    "P07": "REJECT",
+    "P08": "REJECT",
+    "P09": "REJECT",
+    "P10": "REJECT",
+    "P10R": "HOLD",
+    "P11": "REJECT"
+  },
+  "key_assumptions": [
+    "one order = one new customer",
+    "CAC $8/15/25 illustrative only",
+    "outcome probabilities illustrative",
+    "duty uplift +20% in high case (rate UNKNOWN)",
+    "P10R price $34.99 assumed"
+  ],
+  "outstanding_risks": [
+    "no verified supplier",
+    "duty rates unknown",
+    "Shopify Payments payout holds unknown",
+    "demand evidence second-hand (Amazon/Trends blocked)",
+    "videos not watched",
+    "IP checks preliminary only"
+  ],
+  "tests": {
+    "routine": "16/16 PASS",
+    "prototype": "13/13 PASS",
+    "econ_selftest": "PASS",
+    "failed_tests": []
+  },
+  "last_successful_step": "all deliverables written, tests passed, files re-read",
+  "next_safe_task": "If owner picks A: collect Etsy sales counts for top-10 premium wood cable boxes (desk, $0) and wait for supplier replies the owner sends; then update model/economics_inputs.csv P10R landed cost and rerun scorecard + sensitivity. If B: new 10-product screen prioritising US-warehouse suppliers.",
+  "blockers": {
+    "live data": "no store and no de-identified exports (owner)",
+    "supplier quotes": "owner must send inquiries",
+    "video content": "YouTube bot check from cloud IP; owner could watch V05 or provide transcripts",
+    "scheduling": "no authorized recurring job"
+  },
+  "do_not_redo": [
+    "official source review (recheck pricing before relying on it after 2027-01-15)",
+    "11-product screen unless new evidence appears"
+  ]
+}

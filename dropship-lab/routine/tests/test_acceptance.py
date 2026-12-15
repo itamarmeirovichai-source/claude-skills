@@ -320,6 +320,20 @@ class AcceptanceTests(unittest.TestCase):
                f"sessions={m['rows']['sessions']} ad_spend={m['rows']['ad_spend']}", ok)
         self.assertTrue(ok)
 
+    def test_16_label_implies_acceptance(self):
+        for e in [("C020", "E200", "2026-02-20T09:00", "payment_reported", "2026-03-20"),
+                  ("C020", "E201", "2026-02-21T09:00", "label_created", ""),
+                  ("C021", "E210", "2026-02-20T09:00", "payment_reported", "2026-03-20")]:
+            self.sb.append("cases.csv", dict(zip(["case_id", "event_id", "timestamp", "status", "deadline"], e),
+                                             supplier_id="SUP9"))
+        res = self.sb.run()
+        miss = by_kind(res, "MISSING_SUPPLIER_ACCEPTANCE")
+        affected = miss[0].affected if miss else []
+        ok = affected == ["C021"]
+        record("X16", "Paid+label (C020) vs paid only (C021), 10 days, SLA 2", "Only C021 flagged missing acceptance",
+               f"flagged={affected}", ok)
+        self.assertTrue(ok, affected)
+
 
 def tearDownModule():
     lines = ["# Acceptance test results (fictional fixtures)", "",

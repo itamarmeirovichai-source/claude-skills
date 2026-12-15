@@ -1,0 +1,31 @@
+# dropship-lab: private research, planning and QA workspace
+
+Run 1 (2026-12-15). **Decision: do not launch.** 11 products screened. 10 REJECT, 1 HOLD (P10R premium wood cable box). Authorized spend: **$0**. Nothing in this folder is live, sent or published.
+
+| File | Contents |
+|---|---|
+| [01_owner_brief.md](01_owner_brief.md) | Owner brief (Hebrew + English), decision request, decision register |
+| [02_source_register.md](02_source_register.md) | Videos V01–V08, official sources S01–S09 and M01, coverage gaps |
+| [03_product_scorecard.md](03_product_scorecard.md) | Scorecard, competitor evidence, shortlist, investment case |
+| [04_unit_economics.md](04_unit_economics.md) | Editable economics, sensitivity, downside, cash timing |
+| [05_suppliers_inquiries_samples.md](05_suppliers_inquiries_samples.md) | Supplier comparison, unsent inquiries, sample checklist |
+| [06_brand_prototype_copy_qa.md](06_brand_prototype_copy_qa.md) | Names, style guide, asset ledger, copy, claim ledger, QA |
+| [07_creative_testing_budget.md](07_creative_testing_budget.md) | Message matrix, scripts, calendar, experiment cards, budget limits, measurement |
+| [08_integrations_and_owner_decisions.md](08_integrations_and_owner_decisions.md) | Capability audit, integrations, costs, data exposure, owner-only list |
+| [09_fulfillment_service.md](09_fulfillment_service.md) | Order states, exception rules, FTC delay handling, reply drafts |
+| [10_reporting_routine.md](10_reporting_routine.md) | Routine spec, data dictionary, metrics, tests, templates |
+| [11_action_log_checkpoint.md](11_action_log_checkpoint.md) | Action log, restart steps, recovery block (+ `checkpoint.json`) |
+
+Code and data:
+- `routine/`: `econ.py`, `dsops.py`, tests, and `example_output/` (fictional)
+- `model/`: inputs CSV, scorecard, sensitivity
+- `prototype/`: the generic store and its QA
+- `evidence/`: research notes with URLs and labels
+
+Run everything:
+
+```bash
+cd routine && python3 econ.py selftest && python3 -m unittest discover -s tests && cd ..
+python3 model/scorecard.py && python3 model/sensitivity.py
+node prototype/qa/test_prototype.js   # needs Playwright + Chromium
+```

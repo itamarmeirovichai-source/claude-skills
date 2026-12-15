@@ -1,0 +1,81 @@
+# 01 · Owner brief and decision register
+
+Run 1 · 2026-12-15 · market US (provisional) · USD · America/New_York.
+**Authorized spend by this workspace: $0.** Nothing was sent, published or bought.
+
+## תדריך לבעלים (עברית)
+
+**ההחלטה:** לא להשיק אף מוצר. נבדקו 11 מוצרים בשבע קטגוריות.
+- 10 מהם נדחו (REJECT).
+- רק אחד נשאר בהמתנה (HOLD): גרסה "פרימיום" מעץ או במבוק של קופסה להסתרת כבלים (P10R).
+- הסיבה המרכזית: בכל מוצר המחיר הנמוך בחנויות הגדולות (Target, IKEA, Walmart, Amazon) קרוב לעלות שלנו מהספק, ולפעמים נמוך ממנה. נשארים בין 0 ל-12 דולר להזמנה לפני פרסום, וזה לא מספיק כדי לשלם על השגת לקוח.
+- שלושה מוצרים נחסמו גם בגלל סיכון משפטי או בטיחותי: פטנט ותביעות פעילות (P08), סימן מסחר נאכף (P04), ודיווחים על פגיעה בחיות מחמד (P05, P06).
+
+**המספר שהכי יכול לשנות את ההחלטה:** עלות הגעה של קופסת עץ לארה"ב. כדי ש-P10R ישתלם, הקופסה צריכה להגיע עד 14.83 דולר כולל מכס, בתנאי שעלות השגת לקוח היא כ-15 דולר. היום העלות הזו לא ידועה. בנוסף, בפרסום ממומן ברשתות נדרשת המרה של 3.8% ומעלה בעלות של 0.60 דולר לקליק, וזה כמעט לא סביר לחנות חדשה.
+
+**מה הוכן ומה נבדק בפועל:**
+- כלי דיווח מקומי: נבדק ב-16 בדיקות על נתונים בדויים, וכולן עברו.
+- מודל כלכלי: בדיקת החשבון שבהנחיות עברה.
+- אב-טיפוס פרטי של חנות: נבדק ב-13 בדיקות דפדפן, וכולן עברו. הבדיקות מצאו שני באגים אמיתיים (גלילה רוחבית במסך צר ובעיית ניווט מקלדת), ושניהם תוקנו.
+- טיוטות פניות לספקים: לא נשלחו.
+
+**מה עדיין לא מאומת או בידיים שלך:**
+- אף סרטון לא נצפה, כי YouTube חסם את השרת. השתמשנו רק במאמרים הנלווים של Shopify, והם מסומנים ככאלה.
+- אין ספק מאומת, אין דוגמאות, ואין נתוני CAC אמיתיים.
+- שום דבר לא מתוזמן ולא רץ ברקע.
+- כל הפעולות מול חשבונות, ספקים, תקציב ולקוחות הן שלך בלבד.
+
+**החלטה אחת שנדרשת ממך** (פירוט בהמשך): להמשיך עם P10R בבדיקה ללא עלות, לחקור קטגוריות חדשות, או לעצור.
+
+## Decision (English)
+
+| Item | Value |
+|---|---|
+| Recommendation | **Do not launch.** No candidate is READY FOR OWNER REVIEW |
+| Strongest reason | Big-box price floors leave base-case contribution of −$18 to +$12 per order before ads. That cannot fund any realistic acquisition cost (file 04) |
+| Most decision-relevant unknown | P10R delivered landed cost (threshold **≤ $14.83** at an illustrative $15 CAC) and any channel's real CAC |
+| Shortlist | P10R premium wood/bamboo cable box: **HOLD** (file 03 §4) |
+| Cheapest next check | $0: Etsy sales counts and Keyword Planner (owner account), plus 3 written supplier quotes (drafts in file 05, unsent) |
+
+## What was produced and what was actually tested
+
+| Deliverable | Status |
+|---|---|
+| 02 Source register (8 videos, 10 official sources) | written. Videos: **companion-article coverage only** (7) and **metadata only** (V05) |
+| 03 Scorecard, 11 products | written. Scores computed by `model/scorecard.py` |
+| 04 Economics, sensitivity, cash | BUILT. Econ self-test **PASS** |
+| 05 Suppliers, inquiries, sample checklist | written. Inquiries **UNSENT** |
+| 06 Brand, prototype, copy, QA | prototype BUILT and TESTED: **13/13 PASS** (`prototype/qa/RESULTS.md`) |
+| 07 Creative, calendar, experiments, budget table | drafts. **No spend approved** |
+| 08 Capability and integration inventory | written |
+| 09 Fulfillment and service playbook | written. Logic implemented in the routine |
+| 10 Reporting routine | BUILT and TESTED: **16/16 PASS**. **Not scheduled** |
+| 11 Action log and checkpoint | written (`11_action_log_checkpoint.md`, `checkpoint.json`) |
+
+## Unverified, unscheduled or owner-only
+
+- **Unverified:** every supplier term, delivery time, duty rate, CAC, conversion rate and demand volume. Amazon, Walmart, Reddit and Google Trends were blocked, so demand evidence is second-hand.
+- **Unscheduled:** the routine runs only when invoked. No monitoring, alerts or background work exists.
+- **Owner-only:** entity and jurisdiction, Shopify account and KYC, all budgets, supplier contact, samples, store name and trademark search, policies (legal review), any live checkout, pixel, ads or customer messages.
+
+## Grouped decision request (answer one line)
+
+| Option | Consequence | Unlocks |
+|---|---|---|
+| **A. (Recommended) Continue P10R at zero spend.** You send the 3 drafted inquiries, or approve me drafting more. Optionally run Keyword Planner yourself | $0 spent. In about 1 week we know whether a premium box can land at ≤ $14.83 | Phase 1 sample decision; a product-specific store draft |
+| B. Drop P10R and run a fresh desk screen on new categories next run | $0. A new 10-product screen. US-warehouse suppliers prioritized, given the de minimis suspension | new scorecard |
+| C. Stop the dropshipping test | $0. All tooling stays reusable | — |
+
+Also helpful, but not blocking: your jurisdiction and entity (for policies), and any budget limits you want recorded. Default: all UNSET, which means $0.
+
+## Decision register
+
+| # | Date | Decision | By | Evidence | Status |
+|---|---|---|---|---|---|
+| D1 | 2026-12-15 | Scope: ordinary non-regulated goods, US, USD | owner brief | master prompt | active |
+| D2 | 2026-12-15 | Authorized spend = $0 (no limits approved) | default | master prompt | active |
+| D3 | 2026-12-15 | P01–P09, P10 (generic), P11 → REJECT | this run | files 03 and 04 | proposed (owner may challenge) |
+| D4 | 2026-12-15 | P10R → HOLD pending quotes and demand check | this run | file 03 §4 | proposed |
+| D5 | 2026-12-15 | No paid-social test proposed | this run | file 04 §3 (0/12 CAC cells clear break-even) | proposed |
+| D6 | 2026-12-15 | Do not bypass YouTube or other bot checks | safety layer + this run | file 02 | active |
+| D7 | pending | Option A, B or C | **owner** | — | open |

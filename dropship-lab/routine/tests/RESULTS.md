@@ -1,6 +1,6 @@
 # Acceptance test results (fictional fixtures)
 
-Run: 2026-12-15 02:26 UTC · Python 3.13.18
+Run: 2026-12-15 02:39 UTC · Python 3.13.18
 
 | ID | Input | Expected | Observed | Result |
 |---|---|---|---|---|
@@ -19,3 +19,4 @@ Run: 2026-12-15 02:26 UTC · Python 3.13.18
 | X13 | Corrected gross sales for an existing day | Prior version kept with delta | corrections=1 delta={'gross_sales': (350.0, 360.0)} | PASS |
 | X14 | cases.csv with an email column | File rejected, nothing stored | rejected=True | PASS |
 | X15 | Total row + two channel rows | Store total used once (sessions 400, not 800) | sessions=400.0 ad_spend=90.0 | PASS |
+| X16 | Paid+label (C020) vs paid only (C021), 10 days, SLA 2 | Only C021 flagged missing acceptance | flagged=['C021'] | PASS |

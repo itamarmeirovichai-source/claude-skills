@@ -1,0 +1,42 @@
+[
+  {
+    "kind": "SAFETY_COMPLAINT",
+    "priority": "P0",
+    "scope": "cases:SAFETY_COMPLAINT:SUP1",
+    "reason": "Safety complaint. 1 case(s), supplier SUP1.",
+    "evidence_needed": "Photos/description of the hazard; product batch",
+    "owner_decision": "Stop selling pending review; decide customer remedy; consider CPSC report",
+    "affected": [
+      "C005"
+    ],
+    "id": "df369c4008",
+    "status": "new"
+  },
+  {
+    "kind": "LIKELY_MISSED_PROMISE",
+    "priority": "P1",
+    "scope": "cases:LIKELY_MISSED_PROMISE:SUP2",
+    "reason": "Promised ship/delivery date passed without delivery evidence. 2 case(s), supplier SUP2.",
+    "evidence_needed": "Carrier scans; the promise shown at checkout",
+    "owner_decision": "Send delay notice with consent/cancel option per FTC rule (human review)",
+    "affected": [
+      "C003",
+      "C004"
+    ],
+    "id": "8c1680541e",
+    "status": "new"
+  },
+  {
+    "kind": "LABEL_ONLY_NOT_SHIPPED",
+    "priority": "P2",
+    "scope": "cases:LABEL_ONLY_NOT_SHIPPED:SUP2",
+    "reason": "Label created but no carrier possession scan. Do NOT tell the customer it shipped.. 1 case(s), supplier SUP2.",
+    "evidence_needed": "First carrier acceptance scan",
+    "owner_decision": "Chase supplier if no scan within agreed time",
+    "affected": [
+      "C004"
+    ],
+    "id": "45235ff8c5",
+    "status": "new"
+  }
+]

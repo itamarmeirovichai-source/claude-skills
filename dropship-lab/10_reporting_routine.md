@@ -5,7 +5,7 @@ Status vocabulary: **DESIGNED** (written spec) · **BUILT** (local artifact exis
 | Workflow | Status | Proof |
 |---|---|---|
 | Unit economics engine `routine/econ.py` | BUILT, TESTED | `python3 econ.py selftest` → PASS (C=25, after CAC=10, 11 orders, ROAS 2.0) |
-| Daily/weekly reporting routine `routine/dsops.py` | BUILT, TESTED | 15/15 acceptance tests PASS on fictional fixtures, see `routine/tests/RESULTS.md` |
+| Daily/weekly reporting routine `routine/dsops.py` | BUILT, TESTED | 16/16 acceptance tests PASS on fictional fixtures, see `routine/tests/RESULTS.md` |
 | Recurring daily run | **NOT SCHEDULED** | No authorized scheduler job exists. This routine runs only when someone runs it. It does not run in the background. Each invocation resumes from `state/checkpoint.json`. |
 | Run on real store data | **BLOCKED** | No store exists and no de-identified exports were provided. Owner action needed. |
 
@@ -84,9 +84,13 @@ Platform-attributed sales (Meta, Google) are **never summed** with each other or
 
 ## Acceptance tests (fictional data only), last run 2026-12-15
 
-See `routine/tests/RESULTS.md` for the input, expectation and observed outcome of each test. Summary: **T01–T12 PASS; extra X13 (correction history), X14 (PII rejection), X15 (no channel double count) PASS.** No unresolved failures.
+See `routine/tests/RESULTS.md` for the input, expectation and observed outcome of each test. Summary: **T01–T12 PASS. Extra tests X13 (correction history), X14 (PII rejection), X15 (no channel double count) and X16 (a label implies supplier acceptance) PASS.** No unresolved failures.
+
+A fictional example of every output is in `routine/example_output/` (daily briefing, weekly review, decision queue, unsent drafts).
 
 During review, T01 originally passed trivially because the base fixture had 0 open issues. It was strengthened to seed 3 real issues before importing twice. It still passes (3 → 3).
+
+The example run surfaced a false alarm: an order with a supplier-created label was flagged "missing supplier acceptance". The rule now treats a label or any carrier scan as evidence of acceptance. Test X16 guards this.
 
 ## Report templates
 

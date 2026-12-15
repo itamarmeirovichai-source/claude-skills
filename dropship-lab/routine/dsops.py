@@ -78,6 +78,12 @@ def fmt_money(v, cur=""):
     return "N/A" if v is None else f"{v:,.2f} {cur}".strip()
 
 
+def fmt_n(v):
+    if v is None:
+        return "N/A"
+    return f"{int(v)}" if float(v).is_integer() else f"{v:g}"
+
+
 def fmt_pct(v):
     return "N/A" if v is None else f"{v * 100:.1f}%"
 
@@ -506,7 +512,8 @@ def check_cases(store, as_of, issues):
             grouped[("LIKELY_MISSED_PROMISE", sup)].append(cid)
         if "label_created" in statuses and not shipped_evidence:
             grouped[("LABEL_ONLY_NOT_SHIPPED", sup)].append(cid)
-        if "payment_reported" in statuses and "supplier_accepted" not in statuses and not shipped_evidence:
+        progressed = {"supplier_accepted", "label_created"} | SHIPPED_EVIDENCE
+        if "payment_reported" in statuses and not (progressed & set(statuses)):
             first = d(events[0]["timestamp"])
             sla, st = threshold(store, "acceptance_sla_days", as_of)
             if st == "ok" and (as_of - first).days > sla:
@@ -613,10 +620,10 @@ def metrics_block(wm, label):
                   f" (basis: {r['refund_basis'] or 'unknown'})",
                   f"- Contribution before ads {fmt_money(m['contribution_before_ads'], cur)}; after ads "
                   f"{fmt_money(m['contribution_after_ads'], cur)}; operating result {fmt_money(m['operating_result'], cur)}",
-                  f"- Orders {r['valid_orders'] if r['valid_orders'] is not None else 'N/A'} | new customers "
-                  f"{r['new_customers'] if r['new_customers'] is not None else 'N/A'} | CAC {fmt_money(m['cac'], cur)} "
+                  f"- Orders {fmt_n(r['valid_orders'])} | new customers "
+                  f"{fmt_n(r['new_customers'])} | CAC {fmt_money(m['cac'], cur)} "
                   f"| ROAS {('N/A' if m['roas'] is None else f'{m['roas']:.2f}')} | conv {fmt_pct(m['conversion'])} "
-                  f"(={r['completed_checkouts']}/{r['sessions']}) | ATC {fmt_pct(m['add_to_cart_rate'])} | "
+                  f"(={fmt_n(r['completed_checkouts'])}/{fmt_n(r['sessions'])}) | ATC {fmt_pct(m['add_to_cart_rate'])} | "
                   f"checkout abandon {fmt_pct(m['checkout_abandonment'])} | AOV {fmt_money(m['aov'], cur)}"]
     return lines
 
