@@ -2,7 +2,7 @@
   "project": "dropship-lab",
   "run": 3,
   "date": "2026-12-15",
-  "state": "RUN3_COMPLETE_NO_LAUNCH",
+  "state": "RUN4_PHASE1_COMPLETE",
   "scope": {
     "market": "US (provisional)",
     "currency": "USD",
@@ -15,9 +15,10 @@
     "owner_contact": "UNKNOWN",
     "budgets": "UNSET (=0)",
     "product_selection": "none",
-    "pending": "D9: C stop catalog dropshipping (recommended) / D zero-spend private-label validation / B3 another screen (file 13 §3)",
+    "pending": "Run 4 phase 2 go/no-go on 3 weak survivors (file 14), or stop",
     "D7": "owner delegated: \"whatever brings the most total profit\" -> A+B in parallel at $0",
-    "D8": "B2: another catalog screen (owner, 2026-12-15)"
+    "D8": "B2: another catalog screen (owner, 2026-12-15)",
+    "D9": "owner asked to change the filter: absence-first map (run 4)"
   },
   "input_versions_sha256_16": {
     "evidence/official_sources.md": "797a13adc86d3e67",
@@ -31,7 +32,9 @@
     "evidence/products_F.md": "bc420c0c886f06a4",
     "evidence/products_G.md": "788f9e38df516245",
     "evidence/products_H.md": "69ddca9dcd3d2c94",
-    "evidence/products_I.md": "3c04e18cdfb639d6"
+    "evidence/products_I.md": "3c04e18cdfb639d6",
+    "evidence/absence_map_J.md": "4c85c383853adf74",
+    "evidence/absence_map_K.md": "f83a4fda30369a5d"
   },
   "evidence_ids": [
     "V01-V08 (companion/metadata)",
@@ -96,8 +99,8 @@
     "econ_selftest": "PASS",
     "failed_tests": []
   },
-  "last_successful_step": "run 3: 9 specialist products screened with Step 0 gate, models regenerated, docs updated",
-  "next_safe_task": "Wait for D9. If D: desk research on demand for a private-label product (P14 or differentiated P24) and draft factory MOQ inquiries for owner to send. If C: nothing. If B3: new screen using the Step 0 gate in file 13.",
+  "last_successful_step": "run 4 phase 1: absence map of 39 specialist items",
+  "next_safe_task": "If owner says go: phase 2 on rolling clamp cart, hand-saw till, chinchilla ledge set (supplier cost, buy-box, supplier-direct). Otherwise stop.",
   "blockers": {
     "live data": "no store and no de-identified exports (owner)",
     "supplier quotes": "P10R inquiries withdrawn (P10R REJECT); factory MOQ quotes only if D8 = D (owner sends)",

@@ -44,6 +44,14 @@ Machine-readable checkpoint: `checkpoint.json` (scope, owner decisions, input ha
 | 26 | R3 | file 13 citations | self-check | two anchor citations corrected (P22 brand mix-up, P28 price range) | — | — |
 | 27 | R3 | files 01, 11, 13, README, checkpoint | brief | written | — | owner decision D9 |
 
+## Action log, run 4 phase 1 (2026-12-15)
+
+| # | Run ID | Artifact / source | Prompted by | Result | Test status | Outstanding dependency |
+|---|---|---|---|---|---|---|
+| 28 | R4 | owner request via another chat | owner: map Walmart first, then look for what is absent | absence-first brief written; phase 1 started at $0 | — | — |
+| 29 | R4 | 2 agents (absence_map_J/K) | R4 | 39 candidates: 26 cheap, 10 price unknown, 1 not cheap, 2 not found; no blocks bypassed | — | — |
+| 30 | R4 | file 14 | brief | written; phase 2 not run | — | owner go/no-go on phase 2 |
+
 ## Restart instructions (next run)
 
 1. Read `checkpoint.json`. Report changes first; do not redo the items listed under `do_not_redo`.

@@ -17,6 +17,7 @@ Run 3 (2026-12-15). **Decision: do not launch; recommend stopping catalog dropsh
 | [11_action_log_checkpoint.md](11_action_log_checkpoint.md) | Action log, restart steps, recovery block (+ `checkpoint.json`) |
 | [12_run2_screen.md](12_run2_screen.md) | Run 2: buy-box grid, 8 higher-price products, P10R re-check, US-warehouse platforms, D8 |
 | [13_run3_screen.md](13_run3_screen.md) | Run 3: 9 specialist/hobby products with a Step 0 anchor and buy-box gate, D9 |
+| [14_run4_absence_map.md](14_run4_absence_map.md) | Run 4 phase 1: absence-first map of 39 specialist items |
 
 Code and data:
 - `routine/`: `econ.py`, `dsops.py`, tests, and `example_output/` (fictional)
