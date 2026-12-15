@@ -2,6 +2,15 @@
 
 Latest: **run 3** · 2026-12-15 · US · USD. **Authorized spend: $0.** Nothing was sent, published or bought. Runs 1–2 kept below for history.
 
+## עדכון: מותג פרטי (עברית)
+
+**ההחלטה שלך:** עוצרים את דרופשיפינג הקטלוג, ושלב 2 של ריצה 4 לא רץ. במקום זה הרצנו בדיקה בלי עלות של מוצר במותג פרטי. פירוט בקובץ 15.
+- **הבחירה: סט שולחן מעץ תואם**, עם קופסת כבלים, מעמד למסך ומגש כבלים מתחת לשולחן, הכול באותו גימור, במחיר 149 דולר. זה המועמד היחיד ש-Walmart, Target ואמזון לא מוכרות בצורה הזו. הן מוכרות רק חלקים בנפרד.
+- **הכלכלה בתרחיש הבסיסי:** הזמנה אחת עולה לנו כ-83 דולר עד הלקוח, ונשארים כ-47 דולר לפני פרסום. אם השגת לקוח עולה 25 דולר, נשארים כ-22 דולר להזמנה. אם היא עולה 40 דולר, נשארים כ-7. בתרחיש הגרוע ההזמנה מפסידה כסף.
+- **הון בסיכון:** בהזמנה ראשונה של 300 סטים, כ-12 עד 27 אלף דולר במלאי, לפני מכירה ראשונה.
+- **שני המועמדים האחרים:** הפאנלים לוואן ספרינטר הם עם המספרים הכי טובים על הנייר, אבל הם כבר נמכרים בצורה הזו, ועלות המפעל לא ידועה. רהיטי הצ'ינצ'ילה מפסידים כבר בתרחיש הבסיסי.
+- **הצעדים הבאים, בלי עלות ובלי לפנות לאף אחד:** חיפוש פטנטים, בדיקת ביקוש לסט עצמו, ובירור מכס על ייצור בווייטנאם. רק אם כל אלה עוברים, אכין טיוטות פנייה למפעלים, ואתה תחליט אם לשלוח.
+
 ## תדריך ריצה 3 (עברית)
 
 **ההחלטה:** עדיין לא להשיק. בחרת B2, סבב נוסף של סינון מוצרי קטלוג, אז נבדקו 9 מוצרים בנישות תחביב ומומחים: מגדל קוביות למשחקי תפקידים, ארגז לתקליטים, לוח לפדלים של גיטרה, מאכיל ציפורים נגד סנאים, ערכת כוורת למתחילים, מעמד לתיקון אופניים, מתקן לליפוף צמר, מעמד לרקמה ואבן השחזה.
@@ -127,4 +136,6 @@ Also helpful, but not blocking: your jurisdiction and entity (for policies), and
 | D3' | 2026-12-15 | P12–P19 → REJECT (P14 rejected as dropshipping only) | run 2 | file 12, model/ | proposed (owner may challenge) |
 | D8 | 2026-12-15 | Next step: C stop (recommended) / D private-label validation / B2 another screen | **owner chose B2** | file 12 §6 | done |
 | D3'' | 2026-12-15 | P21–P29 → REJECT (Step 0 anchor/buy-box gate) | run 3 | file 13, model/ | proposed (owner may challenge) |
-| D9 | 2026-12-15 | Next step: C stop catalog dropshipping (recommended) / D zero-spend private-label validation / B3 another screen (not recommended) | **pending owner** | file 13 §3 | open |
+| D9 | 2026-12-15 | Next step after run 3 | owner: change the filter (run 4 absence map) | file 14 | done |
+| D10 | 2026-12-15 | Stop catalog dropshipping; skip run-4 phase 2; start zero-cost private-label test | **owner** ("כן, תשלח", via another chat) | file 15 | active |
+| D11 | 2026-12-15 | Private-label pick: matched wood desk set; gate = landed ≤ $59 base + one demand signal | this run | file 15 §4–5 | proposed |

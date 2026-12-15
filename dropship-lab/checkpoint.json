@@ -2,7 +2,7 @@
   "project": "dropship-lab",
   "run": 3,
   "date": "2026-12-15",
-  "state": "RUN4_PHASE1_COMPLETE",
+  "state": "PRIVATE_LABEL_TEST",
   "scope": {
     "market": "US (provisional)",
     "currency": "USD",
@@ -15,10 +15,11 @@
     "owner_contact": "UNKNOWN",
     "budgets": "UNSET (=0)",
     "product_selection": "none",
-    "pending": "Run 4 phase 2 go/no-go on 3 weak survivors (file 14), or stop",
+    "pending": "none blocking; next zero-cost checks in file 15 §5; supplier contact only with owner approval",
     "D7": "owner delegated: \"whatever brings the most total profit\" -> A+B in parallel at $0",
     "D8": "B2: another catalog screen (owner, 2026-12-15)",
-    "D9": "owner asked to change the filter: absence-first map (run 4)"
+    "D9": "owner asked to change the filter: absence-first map (run 4)",
+    "D10": "stop catalog dropshipping; skip run-4 phase 2; start zero-cost private-label test"
   },
   "input_versions_sha256_16": {
     "evidence/official_sources.md": "797a13adc86d3e67",
@@ -34,7 +35,8 @@
     "evidence/products_H.md": "69ddca9dcd3d2c94",
     "evidence/products_I.md": "3c04e18cdfb639d6",
     "evidence/absence_map_J.md": "4c85c383853adf74",
-    "evidence/absence_map_K.md": "f83a4fda30369a5d"
+    "evidence/absence_map_K.md": "f83a4fda30369a5d",
+    "evidence/private_label_L.md": "43e50672e66b4b88"
   },
   "evidence_ids": [
     "V01-V08 (companion/metadata)",
@@ -75,7 +77,10 @@
     "P26": "REJECT",
     "P27": "REJECT",
     "P28": "REJECT",
-    "P29": "REJECT"
+    "P29": "REJECT",
+    "PL1_matched_wood_desk_set": "PICK (gate: landed <= $59 base + one demand signal)",
+    "PL2_sprinter_panels": "NOT PICKED (already sold in this form; cost unquoted)",
+    "PL3_chinchilla_bundle": "NOT PICKED (negative after CAC $25 in base case)"
   },
   "key_assumptions": [
     "one order = one new customer",
@@ -99,8 +104,8 @@
     "econ_selftest": "PASS",
     "failed_tests": []
   },
-  "last_successful_step": "run 4 phase 1: absence map of 39 specialist items",
-  "next_safe_task": "If owner says go: phase 2 on rolling clamp cart, hand-saw till, chinchilla ledge set (supplier cost, buy-box, supplier-direct). Otherwise stop.",
+  "last_successful_step": "private-label test: 3 candidates evaluated, margins calculated, pick documented",
+  "next_safe_task": "Design-patent search (Google Patents), demand check for the trio, Vietnam duty question for a broker (owner sends). Then draft RFQs only if all pass.",
   "blockers": {
     "live data": "no store and no de-identified exports (owner)",
     "supplier quotes": "P10R inquiries withdrawn (P10R REJECT); factory MOQ quotes only if D8 = D (owner sends)",

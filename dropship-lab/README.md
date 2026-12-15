@@ -1,6 +1,6 @@
 # dropship-lab: private research, planning and QA workspace
 
-Run 3 (2026-12-15). **Decision: do not launch; recommend stopping catalog dropshipping (D9, pending owner).** 28 products screened across three runs, 0 pass. Authorized spend: **$0**. Nothing in this folder is live, sent or published.
+Status (2026-12-15): **catalog dropshipping stopped** by the owner after 4 rounds (28 products screened + 39 mapped, 0 pass). Now: zero-cost **private-label** test, pick = matched wood desk set (file 15). Authorized spend: **$0**. Nothing in this folder is live, sent or published.
 
 | File | Contents |
 |---|---|
@@ -18,6 +18,7 @@ Run 3 (2026-12-15). **Decision: do not launch; recommend stopping catalog dropsh
 | [12_run2_screen.md](12_run2_screen.md) | Run 2: buy-box grid, 8 higher-price products, P10R re-check, US-warehouse platforms, D8 |
 | [13_run3_screen.md](13_run3_screen.md) | Run 3: 9 specialist/hobby products with a Step 0 anchor and buy-box gate, D9 |
 | [14_run4_absence_map.md](14_run4_absence_map.md) | Run 4 phase 1: absence-first map of 39 specialist items |
+| [15_private_label.md](15_private_label.md) | Private-label test: 3 candidates, margins, pick (matched wood desk set), go/no-go gate |
 
 Code and data:
 - `routine/`: `econ.py`, `dsops.py`, tests, and `example_output/` (fictional)

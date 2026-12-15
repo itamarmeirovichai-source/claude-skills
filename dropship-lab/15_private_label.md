@@ -1,0 +1,73 @@
+# 15 · Private-label test (owner decision after run 4)
+
+2026-12-15 · US · USD · **spend $0. No supplier contacted. Nothing bought or published.**
+Owner decision (in another chat, approved with "כן, תשלח"): **stop catalog dropshipping** and do not run run-4 phase 2. Start a zero-cost private-label test instead: one product with the owner's own design and brand that Walmart, Target and Amazon don't sell in that form. At most 2–3 candidates, best first.
+
+Evidence: `evidence/private_label_L.md`. Every fact is tagged OBSERVED, REPORTED, UNKNOWN or ASSUMED. Blocked sources were noted and not bypassed:
+- hts.usitc.gov (403), so **duty rates are REPORTED** from a third-party site and need a customs broker.
+- Grovemade (403).
+- Chewy (429).
+
+**Private label is a different model from dropshipping.** A factory makes our design to order at a minimum order quantity (MOQ). It ships by sea to a US third-party warehouse (3PL), which ships each order to the customer. Inventory is bought **before** any sale, so capital is at risk.
+
+## 1. Shared cost inputs
+
+| Input | Value | Tag |
+|---|---|---|
+| Sea freight Shanghai → Los Angeles | $477 per m³ (Dec 2026 spot); a 20-ft container to Long Beach is $5,677 | OBSERVED (gatewaylines.com) |
+| Freight incl. customs, filing and trucking | $267–727 per m³ | ASSUMED |
+| Duty, Chinese wood/bamboo articles | ~40.8% (3.3% base + 37.5% surcharges) | REPORTED, broker must confirm |
+| 3PL pick/pack | $1.50–4.00 per order (ShipBob and ShipMonk publish no rates) | REPORTED |
+| Lacey Act (wood declaration) | applies? | UNKNOWN |
+
+## 2. Candidates (best first)
+
+| # | Candidate | Unit cost @MOQ | MOQ | Landed per unit incl. freight + duty (low/base/high) | 3PL + US shipping per order | Price | Capital at risk (first order) | Sold in this form by Walmart/Target/Amazon? |
+|---|---|---|---|---|---|---|---|---|
+| **1** | **Matched wood desk set:** cable box (box only, no electrical parts), monitor riser and under-desk tray, all in one finish | $18–35 per set (riser $7.70–15.20, box $4.20–6.80, wood tray UNKNOWN, assumed $5–10) | 300–500 sets | $38 / $59 / $84 | $18–31 | $149 | ~$12k–27k (300 sets) to ~$20k–44k (500) | **No, not as a matched set.** The pieces sell separately (Target acacia riser $50 + box $20). KIRIGEN on Amazon sells matching stand and boxes separately |
+| 2 | Sprinter van rear-door organizer panels (pair) | UNKNOWN; assumed $12–30 (no B2B listing found) | 500–1,000 per vehicle variant | $23 / $42 / $61 | $13–22 | $179 | ~$12k–30k per variant | **Yes.** 7+ specialist brands, and generic panels are already on Amazon (price not visible) |
+| 3 | Hardwood chinchilla/rabbit furniture bundle | assumed $5–12 | ~500 per piece | $10.50 / $18.50 / $26.50 | $11–18 | $64 | ~$5k–13k | **Yes, at parity.** Walmart $39.99 vs Chewy $40.99 for the same US maker's ledge set |
+
+## 3. Margin after fees and shipping (CALCULATED)
+
+Computed with `routine/econ.py`. Each order's cost = landed per unit + 3PL and US shipping. Fees, refund, return, replacement and chargeback rates are the same low/base/high scenarios as runs 1–3. The return label is $15/20/25 for the large sets and $8/10/12 for C. CAC = the cost to win one customer.
+
+| Candidate | Case | Cost per order | Contribution before ads (C) | C ÷ price | After CAC $25 | After CAC $40 |
+|---|---|---|---|---|---|---|
+| 1 Desk set $149 | low | $56 | $80.93 | 54% | $55.93 | $40.93 |
+| | **base** | **$83** | **$46.92** | **31%** | **$21.92** | **$6.92** |
+| | high | $115 | −$1.11 | −1% | −$26.11 | −$41.12 |
+| 2 Sprinter pair $179 | low | $36 | $129.00 | 72% | $104.00 | $89.00 |
+| | base | $59 | $98.19 | 55% | $73.19 | $58.19 |
+| | high | $83 | $56.62 | 32% | $31.62 | $16.62 |
+| 3 Chinchilla bundle $64 | low | $21.50 | $36.95 | 58% | $11.95 | −$3.05 |
+| | base | $32.50 | $22.83 | 36% | −$2.17 | −$17.17 |
+| | high | $44.50 | $3.71 | 6% | −$21.29 | −$36.29 |
+
+**Why the ranking is not by margin.** The Sprinter panels have the best numbers on paper. But their factory price is unquoted, their duty treatment is unresolved, and they fail the owner's condition: they are already sold in this form (7+ brands plus Amazon generics). They also serve a small market (US Sprinter sales ~33k in 2025, down ~23%, REPORTED) and carry fitment-return risk.
+
+The desk set is the only candidate that is **absent in this form** at all three retailers. Its base case clears CAC $25 by about $22 per order. It is thin at CAC $40 and loses money in the high case (duty, freight and refunds all bad at once).
+
+## 4. Pick: matched wood desk set (candidate 1)
+
+**Scale of the outcome (illustrative, not a forecast).** In the base case, selling all 300 sets at CAC $25 leaves about 300 × $21.92 ≈ **$6.6k** before monthly fixed costs. At CAC $40 it leaves about **$2.1k**. In the high case the batch loses money. The first order puts ~$12k–27k of inventory at risk before the first sale.
+
+**What would make it defensible**
+- **Owned design language** across the set: one finish, one edge profile, one ventilation pattern, so buyers want the set rather than pieces.
+- **The wood under-desk tray:** none was found at retail (Oakywood's is steel). It is the piece that makes the set unusual.
+- **The bundle itself:** the retailers sell pieces only, so price and messaging can compare the set, not single items.
+- **A US design patent** on the set's ornamental design is possible. It costs money and time, so it is an owner decision.
+- **Brand and content:** desk-setup photos and video, and owner-made content, which keeps CAC down.
+
+**Honest limits:** the set is easy to copy once it sells, and KIRIGEN-type sellers already sell matching pieces separately. No demand signal was found for this exact trio. Branded wood desk bundles are proven at $180–290 (Oakywood ~1,870 Trustpilot reviews, Woodcessories ~1,800 store reviews, both OBSERVED), but that is brand-level demand, not demand for this set.
+
+**IP:** risk low to moderate. The patent search was weak (snippets only). Avoid Oakywood, Grovemade, Threshold and KIRIGEN names in copy, and avoid copying Grovemade's edge profile.
+
+## 5. Next zero-cost checks (in order; none involves contacting anyone)
+
+1. **Design-patent search** on Google Patents for matched desk sets, wood cable boxes and wood risers (public, $0).
+2. **Demand for the trio:** Etsy and Amazon search-snippet counts for "desk set" bundles in wood at $100–200, and Keyword Planner volume (owner's free account).
+3. **Duty:** whether Vietnam-origin wood or bamboo is materially below ~40.8%. Ask a customs broker; the owner sends.
+4. **Only after 1–3 pass:** I draft RFQs for 2–3 factories (one finish, three pieces, 300-set MOQ, sample terms). The owner decides whether to send them.
+
+**Go/no-go gate before any money:** written factory quotes giving a base landed cost per set ≤ **$59**, **and** at least one demand signal for the trio. If either fails, stop. I cannot promise sales or profit.

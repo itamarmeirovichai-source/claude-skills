@@ -52,10 +52,19 @@ Machine-readable checkpoint: `checkpoint.json` (scope, owner decisions, input ha
 | 29 | R4 | 2 agents (absence_map_J/K) | R4 | 39 candidates: 26 cheap, 10 price unknown, 1 not cheap, 2 not found; no blocks bypassed | — | — |
 | 30 | R4 | file 14 | brief | written; phase 2 not run | — | owner go/no-go on phase 2 |
 
+## Action log, private-label test (2026-12-15)
+
+| # | Run ID | Artifact / source | Prompted by | Result | Test status | Outstanding dependency |
+|---|---|---|---|---|---|---|
+| 31 | PL | owner decision via another chat | owner: "כן, תשלח" to stop catalog dropshipping and start a private-label test | run-4 phase 2 cancelled | — | — |
+| 32 | PL | 1 agent (private_label_L) | PL | 3 candidates; duty and 3PL rates REPORTED; hts.usitc.gov 403, not bypassed | — | broker confirmation of duty |
+| 33 | PL | margins via `econ.py` | PL | desk set base C $46.92; Sprinter $98.19 but present in form; chinchilla negative after CAC $25 | econ selftest PASS | real quotes |
+| 34 | PL | file 15, 01, README, checkpoint | brief | written | — | owner: next zero-cost checks |
+
 ## Restart instructions (next run)
 
 1. Read `checkpoint.json`. Report changes first; do not redo the items listed under `do_not_redo`.
-2. Read owner decision **D9** (file 13 §3). C: archive, nothing more to do. D: desk-research demand for a private-label product (P14 wood desk set or a differentiated P24) and draft factory MOQ inquiries (owner sends). B3: new screen with the Step 0 gate from file 13. Do not reopen P01–P29 or P10R without new evidence.
+2. Catalog dropshipping is **stopped** (D10). Continue the private-label checks in file 15 §5 in order; do not contact suppliers without the owner. (Earlier: D9, file 13 §3.) C: archive, nothing more to do. D: desk-research demand for a private-label product (P14 wood desk set or a differentiated P24) and draft factory MOQ inquiries (owner sends). B3: new screen with the Step 0 gate from file 13. Do not reopen P01–P29 or P10R without new evidence.
 3. If live data exists: place de-identified CSVs in `routine/inputs/` (schema in file 10) and run `dsops.py run`.
 4. Recheck Shopify pricing and fees if relying on them after 2027-01-15.
 
