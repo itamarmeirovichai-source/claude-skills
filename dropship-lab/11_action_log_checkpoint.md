@@ -21,21 +21,35 @@ Machine-readable checkpoint: `checkpoint.json` (scope, owner decisions, input ha
 | 13 | R1 | example routine run | verification | false alarm found and fixed; X16 added | 16/16 PASS | — |
 | 14 | R1 | files 01–11 | brief | written and re-read | link/path check PASS | owner decision D7 |
 
+## Action log, run 2 (2026-12-15)
+
+| # | Run ID | Artifact / source | Prompted by | Result | Test status | Outstanding dependency |
+|---|---|---|---|---|---|---|
+| 15 | R2 | owner message (D7) | owner: "whatever brings the most total profit" | interpreted as A + B in parallel at $0 | — | — |
+| 16 | R2 | `model/target_grid.py` buy-box grid | run-1 lesson | built; narrative corrected twice to match the grid | output regenerated | — |
+| 17 | R2 | 3 research agents (products_D/E/F) | D7 | 8 products + P10R re-check + platform survey; blocked sites noted, none bypassed | — | duty rates unverified |
+| 18 | R2 | Target acacia cable box claim | agent report | material and rating re-verified on page; price not re-confirmable (dynamic) | — | — |
+| 19 | R2 | `economics_inputs.csv` P12–P19, `scorecard.py` | research | added; scorecard, screening regenerated; sensitivity unchanged | econ selftest PASS | real quotes |
+| 20 | R2 | P17 verdict | consistency | agent HOLD overridden to REJECT (same big-box anchor rule as P10R) | — | — |
+| 21 | R2 | files 01, 03, 05, 11, 12, README, checkpoint | brief | written; two numeric claims in file 12 corrected after checking against the screen | see below | owner decision D8 |
+
 ## Restart instructions (next run)
 
 1. Read `checkpoint.json`. Report changes first; do not redo the items listed under `do_not_redo`.
-2. If the owner answered D7 = A: update the P10R landed cost in `model/economics_inputs.csv` from **written** quotes only. Then run `python3 model/scorecard.py` and `python3 model/sensitivity.py`, and re-decide.
+2. Read owner decision **D8** (file 12 §6). C: archive, nothing more to do. D: desk-research demand for ~$150 coordinated wood desk sets and draft factory MOQ inquiries (owner sends). B2: new screen; reuse `model/target_grid.py` as the entry filter. Do not reopen P01–P19 or P10R without new evidence.
 3. If live data exists: place de-identified CSVs in `routine/inputs/` (schema in file 10) and run `dsops.py run`.
 4. Recheck Shopify pricing and fees if relying on them after 2027-01-15.
 
 ## Compact recovery block (copy if files are lost)
 
 ```
-dropship-lab run1 2026-12-15 | US/USD | spend authorized $0 | decision: NO LAUNCH
-verdicts: P01-P09,P10,P11 REJECT; P10R premium wood cable box HOLD
-P10R gate: landed <= $14.83 delivered incl. duty @ CAC $15; paid social needs >=3.8% CVR @ $0.60 CPC
+dropship-lab run2 2026-12-15 | US/USD | spend authorized $0 | decision: NO LAUNCH
+verdicts: P01-P19 REJECT; P10R HOLD->REJECT (Target acacia cable box, 4.65/31)
+lesson: higher price fixes math (base C $13-40) but big-box/supplier-direct equivalents undercut every item
+only margin lead: P14 matching wood desk set $149, base C $39.93, needs factory MOQ 300-1000 (not dropship)
+D8 pending: C stop catalog dropshipping (recommended) / D $0 private-label validation / B2 another screen
 facts: Shopify Basic $39/mo ($29 yearly), 2.9%+30c; de minimis suspended (FR 2026-06-24); chargeback $15 (reported)
 FTC: shipment = carrier possession; delay notice + cancel option; seller liable for drop shipper
 tests: routine 16/16, prototype 13/13, econ selftest PASS; nothing scheduled
-next: owner chooses A (zero-spend P10R quotes) / B (new categories) / C (stop)
+next: owner answers D8
 ```

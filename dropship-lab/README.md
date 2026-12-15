@@ -1,6 +1,6 @@
 # dropship-lab: private research, planning and QA workspace
 
-Run 1 (2026-12-15). **Decision: do not launch.** 11 products screened. 10 REJECT, 1 HOLD (P10R premium wood cable box). Authorized spend: **$0**. Nothing in this folder is live, sent or published.
+Run 2 (2026-12-15). **Decision: do not launch; recommend stopping catalog dropshipping (D8, pending owner).** 19 products screened across two runs, 0 pass (P10R moved HOLD → REJECT in run 2). Authorized spend: **$0**. Nothing in this folder is live, sent or published.
 
 | File | Contents |
 |---|---|
@@ -15,10 +15,11 @@ Run 1 (2026-12-15). **Decision: do not launch.** 11 products screened. 10 REJECT
 | [09_fulfillment_service.md](09_fulfillment_service.md) | Order states, exception rules, FTC delay handling, reply drafts |
 | [10_reporting_routine.md](10_reporting_routine.md) | Routine spec, data dictionary, metrics, tests, templates |
 | [11_action_log_checkpoint.md](11_action_log_checkpoint.md) | Action log, restart steps, recovery block (+ `checkpoint.json`) |
+| [12_run2_screen.md](12_run2_screen.md) | Run 2: buy-box grid, 8 higher-price products, P10R re-check, US-warehouse platforms, D8 |
 
 Code and data:
 - `routine/`: `econ.py`, `dsops.py`, tests, and `example_output/` (fictional)
-- `model/`: inputs CSV, scorecard, sensitivity
+- `model/`: inputs CSV, scorecard, sensitivity, buy-box grid (`target_grid.py`)
 - `prototype/`: the generic store and its QA
 - `evidence/`: research notes with URLs and labels
 
@@ -26,6 +27,6 @@ Run everything:
 
 ```bash
 cd routine && python3 econ.py selftest && python3 -m unittest discover -s tests && cd ..
-python3 model/scorecard.py && python3 model/sensitivity.py
+python3 model/scorecard.py && python3 model/sensitivity.py && python3 model/target_grid.py
 node prototype/qa/test_prototype.js   # needs Playwright + Chromium
 ```

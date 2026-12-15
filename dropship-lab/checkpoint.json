@@ -1,8 +1,8 @@
 {
   "project": "dropship-lab",
-  "run": 1,
+  "run": 2,
   "date": "2026-12-15",
-  "state": "RESEARCH_COMPLETE_NO_LAUNCH",
+  "state": "RUN2_COMPLETE_NO_LAUNCH",
   "scope": {
     "market": "US (provisional)",
     "currency": "USD",
@@ -15,7 +15,8 @@
     "owner_contact": "UNKNOWN",
     "budgets": "UNSET (=0)",
     "product_selection": "none",
-    "pending": "D7: option A/B/C (file 01)"
+    "pending": "D8: C stop catalog dropshipping (recommended) / D zero-spend private-label validation (P14) / B2 another screen (file 12 §6)",
+    "D7": "owner delegated: \"whatever brings the most total profit\" -> A+B in parallel at $0"
   },
   "input_versions_sha256_16": {
     "evidence/official_sources.md": "797a13adc86d3e67",
@@ -23,7 +24,10 @@
     "evidence/products_B.md": "943b8f01860cd750",
     "evidence/products_C.md": "df2b1dbdcb0eb702",
     "evidence/videos.md": "fcbf3c6b3ee124c6",
-    "model/economics_inputs.csv": "3b7c913204008d17"
+    "model/economics_inputs.csv": "3b6bd9e4c747bcbd",
+    "evidence/products_D.md": "33da8e0bc91d0e61",
+    "evidence/products_E.md": "fda9c6aa20b72a14",
+    "evidence/products_F.md": "bc420c0c886f06a4"
   },
   "evidence_ids": [
     "V01-V08 (companion/metadata)",
@@ -31,7 +35,8 @@
     "M01",
     "FR 2026-12669/12670 de minimis",
     "Shopify pricing 2026-12-15",
-    "products_A/B/C evidence files"
+    "products_A/B/C evidence files",
+    "products_D/E/F evidence files (run 2)"
   ],
   "verdicts": {
     "P01": "REJECT",
@@ -44,15 +49,24 @@
     "P08": "REJECT",
     "P09": "REJECT",
     "P10": "REJECT",
-    "P10R": "HOLD",
-    "P11": "REJECT"
+    "P10R": "REJECT (run 2; was HOLD)",
+    "P11": "REJECT",
+    "P12": "REJECT",
+    "P13": "REJECT",
+    "P14": "REJECT as dropshipping; only viable as private-label inventory (D8 option D)",
+    "P15": "REJECT",
+    "P16": "REJECT",
+    "P17": "REJECT",
+    "P18": "REJECT",
+    "P19": "REJECT"
   },
   "key_assumptions": [
     "one order = one new customer",
     "CAC $8/15/25 illustrative only",
     "outcome probabilities illustrative",
     "duty uplift +20% in high case (rate UNKNOWN)",
-    "P10R price $34.99 assumed"
+    "P10R price $34.99 assumed",
+    "run 2 duty allowance for China-shipped goods 15-60% ASSUMED (unverified)"
   ],
   "outstanding_risks": [
     "no verified supplier",
@@ -68,16 +82,16 @@
     "econ_selftest": "PASS",
     "failed_tests": []
   },
-  "last_successful_step": "all deliverables written, tests passed, files re-read",
-  "next_safe_task": "If owner picks A: collect Etsy sales counts for top-10 premium wood cable boxes (desk, $0) and wait for supplier replies the owner sends; then update model/economics_inputs.csv P10R landed cost and rerun scorecard + sensitivity. If B: new 10-product screen prioritising US-warehouse suppliers.",
+  "last_successful_step": "run 2: 8 products + P10R re-check screened, models regenerated, docs updated",
+  "next_safe_task": "Wait for D8. If D: desk research on demand for ~$150 coordinated wood desk sets (public review/sales counts) and draft factory MOQ inquiries for owner to send. If C: nothing. If B2: new screen filtered by model/target_grid.py.",
   "blockers": {
     "live data": "no store and no de-identified exports (owner)",
-    "supplier quotes": "owner must send inquiries",
+    "supplier quotes": "P10R inquiries withdrawn (P10R REJECT); factory MOQ quotes only if D8 = D (owner sends)",
     "video content": "YouTube bot check from cloud IP; owner could watch V05 or provide transcripts",
     "scheduling": "no authorized recurring job"
   },
   "do_not_redo": [
     "official source review (recheck pricing before relying on it after 2027-01-15)",
-    "11-product screen unless new evidence appears"
+    "P01-P19 and P10R screens unless new evidence appears"
   ]
 }

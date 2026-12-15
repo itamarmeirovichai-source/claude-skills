@@ -1,5 +1,7 @@
 # 05 · Supplier comparison, unsent inquiries and sample checklist
 
+> **Run 2 update (2026-12-15):** P10R is now **REJECT**, so the three P10R inquiries below are **no longer recommended**; do not send them. A survey of US-warehouse supply platforms (Spocket, Syncee, CJ, AliExpress US stock, Doba, TopDawg, Zendrop) is in [file 12 §4](12_run2_screen.md) and `evidence/products_F.md`.
+
 Supplier evidence for all 11 products is in `evidence/products_*.md` §8. **No supplier is approved or verified.** None has given written terms, and no sample has been ordered. Quoted delivery windows are **REPORTED promises**. Observed delivery requires a shipment record. The status of every candidate below is **UNVERIFIED**.
 
 ## 1. P10R (HOLD): candidate suppliers for a premium, box-only, vented cable box

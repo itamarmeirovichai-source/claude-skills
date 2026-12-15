@@ -41,6 +41,23 @@ MANUAL = {
              gate="ECONOMICS (generic plastic): IKEA $7.99 / Target $13.99 anchors; base break-even CAC $7.56. Premium redesign P10R kept as HOLD"),
  "P11": dict(demand=3, differentiation=1, returns=1, brand_demo=3, legal_safety=3, validation=2,
              gate="PRODUCT: core complaint is that it doesn't work long enough; ~$1 price anchors; off-season"),
+ # ---- Run 2 (2026-12-15): higher-price screen; evidence in evidence/products_D/E/F.md ----
+ "P12": dict(demand=3, differentiation=2, returns=2, brand_demo=4, legal_safety=4, validation=2,
+             gate="MARKET: bamboo/MDF risers $23-50 at Target/Walmart/Amazon; no US-warehouse solid hardwood found, hardwood lands >=~$45"),
+ "P13": dict(demand=3, differentiation=1, returns=3, brand_demo=3, legal_safety=4, validation=2,
+             gate="ECONOMICS+MARKET: price ceiling ~$30-40 (Monoprice $29.99 at Target, VIVO $39.99); base break-even CAC $13.31"),
+ "P14": dict(demand=2, differentiation=3, returns=2, brand_demo=4, legal_safety=4, validation=1,
+             gate="SUPPLY/MODEL: no matching-finish dropship supplier; only Alibaba bamboo factories at MOQ 300-1,000 = inventory model (owner decision D8)"),
+ "P15": dict(demand=3, differentiation=1, returns=1, brand_demo=3, legal_safety=3, validation=2,
+             gate="MARKET: Target Brightroom wall rack $37, IKEA BOAXEL $8; transit breakage and wall-install returns"),
+ "P16": dict(demand=3, differentiation=0, returns=3, brand_demo=3, legal_safety=2, validation=2,
+             gate="MARKET+CLAIMS: 12-packs $27-33 at Target/Home Depot/Walmart; rivals use unsubstantiated soundproof/flame-retardant claims"),
+ "P17": dict(demand=2, differentiation=1, returns=3, brand_demo=3, legal_safety=3, validation=1,
+             gate="MARKET+LABELING: Target lidded fabric hampers $14-17 (1,038 reviews); margin only with polyester, which cannot be sold as linen"),
+ "P18": dict(demand=4, differentiation=1, returns=2, brand_demo=3, legal_safety=3, validation=2,
+             gate="MARKET: squeezed between $15-35 mass covers and $66-140 warrantied brands; vehicle-fit returns; safety-claim pressure"),
+ "P19": dict(demand=3, differentiation=1, returns=1, brand_demo=3, legal_safety=3, validation=1,
+             gate="MARKET+SEASON: US-warehouse makers sell direct at Target/Walmart $65-140 free ship; 26-47 lb returns; spring-only demand"),
 }
 
 

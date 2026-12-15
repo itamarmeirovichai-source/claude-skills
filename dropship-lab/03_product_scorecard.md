@@ -1,5 +1,7 @@
 # 03 · Product scorecard, competitor evidence and shortlist
 
+> **Run 2 update (2026-12-15):** P10R moved **HOLD → REJECT** (Target sells its own acacia-wood cable box, 4.65★/31). Eight more products (P12–P19) were screened and rejected. The regenerated table in `model/scorecard_output.md` now covers P01–P19. See [file 12](12_run2_screen.md). The run-1 text below is kept as history.
+
 Research window: 2026-12-15 (single day, US market, USD). 11 products across **seven categories**: kitchen, home organization, pet, laundry, car, garden and home office. All are ordinary, non-regulated goods. Children's goods, ingestibles, cosmetics, electronics and protective equipment were excluded up front.
 
 Evidence files, with every fact tagged OBSERVED / REPORTED / UNKNOWN plus URL and access date: `evidence/products_A.md` (P01–P03), `evidence/products_B.md` (P04–P07), `evidence/products_C.md` (P08–P11). Section numbers below (e.g. "A§10") point into those files.

@@ -11,3 +11,11 @@
 | P09 | 3 | 1 | 1 | U | U | 1 | 1 | 3 | 2 | 1 | 26.0 | 80% | 46.0 | 8.58 | 3.06 | -28.53 | ECONOMICS: dropship landed $32-35 (US-ship $50-78) vs retail $35-70; ~8 lb returns; off-season |
 | P10 | 3 | 1 | 4 | U | U | 2 | 2 | 3 | 3 | 3 | 43.0 | 80% | 63.0 | 14.99 | 7.56 | -6.46 | ECONOMICS (generic plastic): IKEA $7.99 / Target $13.99 anchors; base break-even CAC $7.56. Premium redesign P10R kept as HOLD |
 | P11 | 3 | 1 | 3 | U | U | 1 | 1 | 3 | 3 | 2 | 35.0 | 80% | 55.0 | 8.16 | 3.15 | -9.65 | PRODUCT: core complaint is that it doesn't work long enough; ~$1 price anchors; off-season |
+| P12 | 3 | 2 | 4 | U | U | 2 | 4 | 4 | 4 | 2 | 51.0 | 80% | 71.0 | 50.54 | 27.24 | 2.58 | MARKET: bamboo/MDF risers $23-50 at Target/Walmart/Amazon; no US-warehouse solid hardwood found, hardwood lands >=~$45 |
+| P13 | 3 | 1 | 4 | U | U | 3 | 3 | 3 | 4 | 2 | 48.0 | 80% | 68.0 | 21.34 | 13.31 | 0.61 | ECONOMICS+MARKET: price ceiling ~$30-40 (Monoprice $29.99 at Target, VIVO $39.99); base break-even CAC $13.31 |
+| P14 | 2 | 3 | 3 | U | U | 2 | 4 | 4 | 4 | 1 | 46.0 | 80% | 66.0 | 72.91 | 39.93 | -6.01 | SUPPLY/MODEL: no matching-finish dropship supplier; only Alibaba bamboo factories at MOQ 300-1,000 = inventory model (owner decision D8) |
+| P15 | 3 | 1 | 3 | U | U | 1 | 3 | 3 | 3 | 2 | 39.0 | 80% | 59.0 | 39.03 | 14.48 | -46.99 | MARKET: Target Brightroom wall rack $37, IKEA BOAXEL $8; transit breakage and wall-install returns |
+| P16 | 3 | 0 | 4 | U | U | 3 | 4 | 3 | 2 | 2 | 44.0 | 80% | 64.0 | 33.46 | 22.38 | -7.09 | MARKET+CLAIMS: 12-packs $27-33 at Target/Home Depot/Walmart; rivals use unsubstantiated soundproof/flame-retardant claims |
+| P17 | 2 | 1 | 5 | U | U | 3 | 4 | 3 | 3 | 1 | 47.0 | 80% | 67.0 | 38.51 | 29.52 | 8.51 | MARKET+LABELING: Target lidded fabric hampers $14-17 (1,038 reviews); margin only with polyester, which cannot be sold as linen |
+| P18 | 4 | 1 | 3 | U | U | 2 | 3 | 3 | 3 | 2 | 44.0 | 80% | 64.0 | 38.10 | 19.70 | -6.13 | MARKET: squeezed between $15-35 mass covers and $66-140 warrantied brands; vehicle-fit returns; safety-claim pressure |
+| P19 | 3 | 1 | 2 | U | U | 1 | 4 | 3 | 3 | 1 | 37.0 | 80% | 57.0 | 68.21 | 21.47 | -18.61 | MARKET+SEASON: US-warehouse makers sell direct at Target/Walmart $65-140 free ship; 26-47 lb returns; spring-only demand |

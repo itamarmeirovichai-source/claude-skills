@@ -1,7 +1,31 @@
 # 01 · Owner brief and decision register
 
-Run 1 · 2026-12-15 · market US (provisional) · USD · America/New_York.
-**Authorized spend by this workspace: $0.** Nothing was sent, published or bought.
+Latest: **run 2** · 2026-12-15 · US · USD. **Authorized spend: $0.** Nothing was sent, published or bought. Run 1 brief kept below for history.
+
+## תדריך ריצה 2 (עברית)
+
+**ההחלטה:** עדיין לא להשיק. ביקשת "מה שיביא הכי הרבה רווח", אז הרצתי במקביל את A ואת B: בדיקה חוזרת של קופסת העץ (P10R) וסינון של 8 מוצרים חדשים במחירים גבוהים יותר ($39–149).
+- **P10R ירד מ-HOLD ל-REJECT:** ל-Target יש קופסת כבלים משלה מעץ שיטה (acacia). את החומר ואת הדירוג (4.65 מ-31 ביקורות) אימתתי בעצמי. את המחיר, 20 דולר, ראה סוכן המחקר; אני לא הצלחתי לאמת אותו כי הוא נטען בדף רק אחרי הטעינה. זה מול 34.99 שלנו. לכן כבר לא מומלץ לשלוח את 3 הפניות לספקים מקובץ 05.
+- **8 המוצרים החדשים נדחו כולם:** מעמד עץ למסך, מגש כבלים, סט שולחן מעץ, מתקן ייבוש לקיר, לוחות אקוסטיים, סל כביסה, כיסוי מושב לכלב וערוגה מוגבהת ממתכת.
+- **מה השתנה:** המחיר הגבוה תיקן את החשבון. התרומה להזמנה עלתה ל-13 עד 40 דולר, לעומת מינוס 18 עד פלוס 12 בריצה 1. אבל בכל מוצר יש רשת גדולה, או הספק עצמו, שמוכרים משהו דומה בזול יותר. 19 מוצרים נבדקו בשתי הריצות, ואף אחד לא עבר.
+- **היחיד עם מספרים טובים:** סט שולחן עץ תואם (P14), עם תרומה של כ-40 דולר להזמנה. אבל אף ספק דרופשיפינג לא מוכר סט כזה. רק מפעלים, בהזמנה מינימלית של 300 עד 1,000 יחידות. זה כבר עסק עם מלאי והון בסיכון, לא דרופשיפינג.
+
+**ההמלצה שלי (D8):** לעצור את חיפוש מוצרי הקטלוג לדרופשיפינג (אפשרות C). הכלים שנבנו נשמרים. אם אתה מוכן לשקול עסק עם מלאי, אפשרות D היא בדיקת ביקוש ללא עלות לסט עץ במותג פרטי, לפני כל החלטה על כסף. אני לא יכול להבטיח מכירות או רווח. פירוט בקובץ 12.
+
+## Run 2 decision (English)
+
+| Item | Value |
+|---|---|
+| Recommendation | **Do not launch. Stop catalog dropshipping (D8 = C).** 19 products across two runs, 0 pass |
+| Strongest reason | Higher prices fixed the arithmetic (base C $13–40) but every item has a big-box or supplier-direct equivalent selling for less (file 12 §3) |
+| P10R | HOLD → **REJECT**: Target's own acacia-wood cable box, 4.65★ (31). Material and rating verified by me; the $20 price was seen by the research agent but I could not re-confirm it (it loads dynamically) |
+| Only lead with workable margins | P14 matching wood desk set ($149, base C $39.93): **not available as dropshipping**; requires factory MOQ 300–1,000 (option D, owner decision) |
+| Cheapest next check (if D) | $0: public review/sales counts for coordinated wood desk sets; factory MOQ inquiries drafted by me, sent by you |
+
+---
+
+## Run 1 brief (history)
+
 
 ## תדריך לבעלים (עברית)
 
@@ -78,4 +102,7 @@ Also helpful, but not blocking: your jurisdiction and entity (for policies), and
 | D4 | 2026-12-15 | P10R → HOLD pending quotes and demand check | this run | file 03 §4 | proposed |
 | D5 | 2026-12-15 | No paid-social test proposed | this run | file 04 §3 (0/12 CAC cells clear break-even) | proposed |
 | D6 | 2026-12-15 | Do not bypass YouTube or other bot checks | safety layer + this run | file 02 | active |
-| D7 | pending | Option A, B or C | **owner** | — | open |
+| D7 | 2026-12-15 | Owner: "whatever brings the most total profit" → run A + B in parallel at $0 | owner (delegated) | file 12 | done |
+| D4' | 2026-12-15 | P10R HOLD → REJECT (Target acacia box) | run 2 | file 12 §2 | proposed |
+| D3' | 2026-12-15 | P12–P19 → REJECT (P14 rejected as dropshipping only) | run 2 | file 12, model/ | proposed (owner may challenge) |
+| D8 | 2026-12-15 | Next step: C stop catalog dropshipping (recommended) / D zero-spend private-label validation / B2 another screen | **pending owner** | file 12 §6 | open |
