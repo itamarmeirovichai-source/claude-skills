@@ -1,0 +1,4 @@
+# FICTIONAL TEST DATA ONLY
+sku,supplier_id,quote_date,warehouse,stock_status,stock_evidence_date,landed_cost,currency,promised_processing_days,promised_transit_days,quote_expiry
+SKU-A,SUP1,2026-02-20,US,in_stock,2026-03-01,12.00,USD,2,5,2026-04-30
+SKU-B,SUP2,2026-02-20,US,in_stock,2026-03-01,9.00,USD,2,6,2026-04-30
