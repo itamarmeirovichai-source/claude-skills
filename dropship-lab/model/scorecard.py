@@ -58,6 +58,25 @@ MANUAL = {
              gate="MARKET: squeezed between $15-35 mass covers and $66-140 warrantied brands; vehicle-fit returns; safety-claim pressure"),
  "P19": dict(demand=3, differentiation=1, returns=1, brand_demo=3, legal_safety=3, validation=1,
              gate="MARKET+SEASON: US-warehouse makers sell direct at Target/Walmart $65-140 free ship; 26-47 lb returns; spring-only demand"),
+ # ---- Run 3 (2026-12-15): specialist/hobby niches; evidence in evidence/products_G/H/I.md (Step-0 anchor gate) ----
+ "P21": dict(demand=3, differentiation=1, returns=3, brand_demo=4, legal_safety=4, validation=1,
+             gate="ANCHOR+ECONOMICS: Walmart C4Labs tower+tray $34.99 (58% of price), generics $10-25; base landed $37 > $26.81 buy-box"),
+ "P22": dict(demand=3, differentiation=1, returns=2, brand_demo=3, legal_safety=4, validation=1,
+             gate="ANCHOR+ECONOMICS: Crosley solid-wood crate $25-45 at Target/Walmart/Home Depot (~7K Amazon reviews); base landed $39 > $35.56"),
+ "P23": dict(demand=3, differentiation=1, returns=3, brand_demo=3, legal_safety=4, validation=1,
+             gate="ANCHOR: Donner DB-2 $44.61 (4,397 ratings) at 50% of price; Pedaltrain/Gator own $100-140 tier"),
+ "P24": dict(demand=3, differentiation=0, returns=3, brand_demo=3, legal_safety=4, validation=1,
+             gate="ANCHOR: same weight-activated mechanism $22-36 at Walmart/Home Depot (31-51% of price); Brome owns premium and is also at big box"),
+ "P25": dict(demand=2, differentiation=1, returns=1, brand_demo=3, legal_safety=3, validation=1,
+             gate="ECONOMICS: US-warehouse sellers retail the same kit at $121-135; lowest landed $106 > $88.08 buy-box; heavy, seasonal"),
+ "P26": dict(demand=3, differentiation=1, returns=1, brand_demo=3, legal_safety=3, validation=1,
+             gate="ANCHOR: Walmart Yaheetech $49.99, Target VEVOR $54.99 (56% of price); Amazon leaders ~10K ratings"),
+ "P27": dict(demand=2, differentiation=2, returns=3, brand_demo=3, legal_safety=4, validation=1,
+             gate="ECONOMICS: all-wood set lands ~$53 vs $35.56 buy-box; combos $20-50 at Walmart/Amazon/eBay; Knit Picks $65.99"),
+ "P28": dict(demand=2, differentiation=1, returns=2, brand_demo=3, legal_safety=4, validation=1,
+             gate="ANCHOR: wooden floor stands $24-43 at Walmart (ratings unconfirmed); base landed $40 > $35.56"),
+ "P29": dict(demand=4, differentiation=0, returns=3, brand_demo=3, legal_safety=3, validation=1,
+             gate="ANCHOR: 2-stone kits $24.69 Walmart, $31.95 Target 3P, Sharp Pebble ~$39 (~11K ratings); base landed $22 > $18.05"),
 }
 
 

@@ -1,6 +1,6 @@
 # dropship-lab: private research, planning and QA workspace
 
-Run 2 (2026-12-15). **Decision: do not launch; recommend stopping catalog dropshipping (D8, pending owner).** 19 products screened across two runs, 0 pass (P10R moved HOLD → REJECT in run 2). Authorized spend: **$0**. Nothing in this folder is live, sent or published.
+Run 3 (2026-12-15). **Decision: do not launch; recommend stopping catalog dropshipping (D9, pending owner).** 28 products screened across three runs, 0 pass. Authorized spend: **$0**. Nothing in this folder is live, sent or published.
 
 | File | Contents |
 |---|---|
@@ -16,6 +16,7 @@ Run 2 (2026-12-15). **Decision: do not launch; recommend stopping catalog dropsh
 | [10_reporting_routine.md](10_reporting_routine.md) | Routine spec, data dictionary, metrics, tests, templates |
 | [11_action_log_checkpoint.md](11_action_log_checkpoint.md) | Action log, restart steps, recovery block (+ `checkpoint.json`) |
 | [12_run2_screen.md](12_run2_screen.md) | Run 2: buy-box grid, 8 higher-price products, P10R re-check, US-warehouse platforms, D8 |
+| [13_run3_screen.md](13_run3_screen.md) | Run 3: 9 specialist/hobby products with a Step 0 anchor and buy-box gate, D9 |
 
 Code and data:
 - `routine/`: `econ.py`, `dsops.py`, tests, and `example_output/` (fictional)

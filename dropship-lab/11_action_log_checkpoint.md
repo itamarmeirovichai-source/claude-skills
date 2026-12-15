@@ -33,23 +33,34 @@ Machine-readable checkpoint: `checkpoint.json` (scope, owner decisions, input ha
 | 20 | R2 | P17 verdict | consistency | agent HOLD overridden to REJECT (same big-box anchor rule as P10R) | — | — |
 | 21 | R2 | files 01, 03, 05, 11, 12, README, checkpoint | brief | written; two numeric claims in file 12 corrected after checking against the screen | see below | owner decision D8 |
 
+## Action log, run 3 (2026-12-15)
+
+| # | Run ID | Artifact / source | Prompted by | Result | Test status | Outstanding dependency |
+|---|---|---|---|---|---|---|
+| 22 | R3 | owner message (D8) | owner: B2 "another catalog screen" (sent from another chat with the owner's Allow) | started run 3; confirmation back to that chat refused (trusted-device check), owner told here | — | — |
+| 23 | R3 | Step 0 anchor + buy-box gate | run-2 lesson | added to the research brief before deep research | — | — |
+| 24 | R3 | 3 research agents (products_G/H/I) | D8 | 9 products, all fail Step 0; blocked sites noted, none bypassed | — | duty rates unverified |
+| 25 | R3 | `economics_inputs.csv` P21–P29, `scorecard.py` | research | added; outputs regenerated | see verification | — |
+| 26 | R3 | file 13 citations | self-check | two anchor citations corrected (P22 brand mix-up, P28 price range) | — | — |
+| 27 | R3 | files 01, 11, 13, README, checkpoint | brief | written | — | owner decision D9 |
+
 ## Restart instructions (next run)
 
 1. Read `checkpoint.json`. Report changes first; do not redo the items listed under `do_not_redo`.
-2. Read owner decision **D8** (file 12 §6). C: archive, nothing more to do. D: desk-research demand for ~$150 coordinated wood desk sets and draft factory MOQ inquiries (owner sends). B2: new screen; reuse `model/target_grid.py` as the entry filter. Do not reopen P01–P19 or P10R without new evidence.
+2. Read owner decision **D9** (file 13 §3). C: archive, nothing more to do. D: desk-research demand for a private-label product (P14 wood desk set or a differentiated P24) and draft factory MOQ inquiries (owner sends). B3: new screen with the Step 0 gate from file 13. Do not reopen P01–P29 or P10R without new evidence.
 3. If live data exists: place de-identified CSVs in `routine/inputs/` (schema in file 10) and run `dsops.py run`.
 4. Recheck Shopify pricing and fees if relying on them after 2027-01-15.
 
 ## Compact recovery block (copy if files are lost)
 
 ```
-dropship-lab run2 2026-12-15 | US/USD | spend authorized $0 | decision: NO LAUNCH
-verdicts: P01-P19 REJECT; P10R HOLD->REJECT (Target acacia cable box, 4.65/31)
+dropship-lab run3 2026-12-15 | US/USD | spend authorized $0 | decision: NO LAUNCH
+verdicts: P01-P29 REJECT; P10R HOLD->REJECT (Target acacia cable box, 4.65/31); run 3 = specialist niches, 9/9 fail Step 0
 lesson: higher price fixes math (base C $13-40) but big-box/supplier-direct equivalents undercut every item
 only margin lead: P14 matching wood desk set $149, base C $39.93, needs factory MOQ 300-1000 (not dropship)
-D8 pending: C stop catalog dropshipping (recommended) / D $0 private-label validation / B2 another screen
+D8 = B2 (owner). D9 pending: C stop (recommended) / D $0 private-label validation / B3 another screen
 facts: Shopify Basic $39/mo ($29 yearly), 2.9%+30c; de minimis suspended (FR 2026-06-24); chargeback $15 (reported)
 FTC: shipment = carrier possession; delay notice + cancel option; seller liable for drop shipper
 tests: routine 16/16, prototype 13/13, econ selftest PASS; nothing scheduled
-next: owner answers D8
+next: owner answers D9
 ```

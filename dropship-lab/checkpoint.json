@@ -1,8 +1,8 @@
 {
   "project": "dropship-lab",
-  "run": 2,
+  "run": 3,
   "date": "2026-12-15",
-  "state": "RUN2_COMPLETE_NO_LAUNCH",
+  "state": "RUN3_COMPLETE_NO_LAUNCH",
   "scope": {
     "market": "US (provisional)",
     "currency": "USD",
@@ -15,8 +15,9 @@
     "owner_contact": "UNKNOWN",
     "budgets": "UNSET (=0)",
     "product_selection": "none",
-    "pending": "D8: C stop catalog dropshipping (recommended) / D zero-spend private-label validation (P14) / B2 another screen (file 12 §6)",
-    "D7": "owner delegated: \"whatever brings the most total profit\" -> A+B in parallel at $0"
+    "pending": "D9: C stop catalog dropshipping (recommended) / D zero-spend private-label validation / B3 another screen (file 13 §3)",
+    "D7": "owner delegated: \"whatever brings the most total profit\" -> A+B in parallel at $0",
+    "D8": "B2: another catalog screen (owner, 2026-12-15)"
   },
   "input_versions_sha256_16": {
     "evidence/official_sources.md": "797a13adc86d3e67",
@@ -24,10 +25,13 @@
     "evidence/products_B.md": "943b8f01860cd750",
     "evidence/products_C.md": "df2b1dbdcb0eb702",
     "evidence/videos.md": "fcbf3c6b3ee124c6",
-    "model/economics_inputs.csv": "3b6bd9e4c747bcbd",
+    "model/economics_inputs.csv": "3ea396cb26a29029",
     "evidence/products_D.md": "33da8e0bc91d0e61",
     "evidence/products_E.md": "fda9c6aa20b72a14",
-    "evidence/products_F.md": "bc420c0c886f06a4"
+    "evidence/products_F.md": "bc420c0c886f06a4",
+    "evidence/products_G.md": "788f9e38df516245",
+    "evidence/products_H.md": "69ddca9dcd3d2c94",
+    "evidence/products_I.md": "3c04e18cdfb639d6"
   },
   "evidence_ids": [
     "V01-V08 (companion/metadata)",
@@ -36,7 +40,8 @@
     "FR 2026-12669/12670 de minimis",
     "Shopify pricing 2026-12-15",
     "products_A/B/C evidence files",
-    "products_D/E/F evidence files (run 2)"
+    "products_D/E/F evidence files (run 2)",
+    "products_G/H/I evidence files (run 3)"
   ],
   "verdicts": {
     "P01": "REJECT",
@@ -58,7 +63,16 @@
     "P16": "REJECT",
     "P17": "REJECT",
     "P18": "REJECT",
-    "P19": "REJECT"
+    "P19": "REJECT",
+    "P21": "REJECT",
+    "P22": "REJECT",
+    "P23": "REJECT",
+    "P24": "REJECT",
+    "P25": "REJECT",
+    "P26": "REJECT",
+    "P27": "REJECT",
+    "P28": "REJECT",
+    "P29": "REJECT"
   },
   "key_assumptions": [
     "one order = one new customer",
@@ -82,8 +96,8 @@
     "econ_selftest": "PASS",
     "failed_tests": []
   },
-  "last_successful_step": "run 2: 8 products + P10R re-check screened, models regenerated, docs updated",
-  "next_safe_task": "Wait for D8. If D: desk research on demand for ~$150 coordinated wood desk sets (public review/sales counts) and draft factory MOQ inquiries for owner to send. If C: nothing. If B2: new screen filtered by model/target_grid.py.",
+  "last_successful_step": "run 3: 9 specialist products screened with Step 0 gate, models regenerated, docs updated",
+  "next_safe_task": "Wait for D9. If D: desk research on demand for a private-label product (P14 or differentiated P24) and draft factory MOQ inquiries for owner to send. If C: nothing. If B3: new screen using the Step 0 gate in file 13.",
   "blockers": {
     "live data": "no store and no de-identified exports (owner)",
     "supplier quotes": "P10R inquiries withdrawn (P10R REJECT); factory MOQ quotes only if D8 = D (owner sends)",
@@ -92,6 +106,6 @@
   },
   "do_not_redo": [
     "official source review (recheck pricing before relying on it after 2027-01-15)",
-    "P01-P19 and P10R screens unless new evidence appears"
+    "P01-P29 and P10R screens unless new evidence appears"
   ]
 }

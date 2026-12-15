@@ -19,3 +19,12 @@
 | P17 | 2 | 1 | 5 | U | U | 3 | 4 | 3 | 3 | 1 | 47.0 | 80% | 67.0 | 38.51 | 29.52 | 8.51 | MARKET+LABELING: Target lidded fabric hampers $14-17 (1,038 reviews); margin only with polyester, which cannot be sold as linen |
 | P18 | 4 | 1 | 3 | U | U | 2 | 3 | 3 | 3 | 2 | 44.0 | 80% | 64.0 | 38.10 | 19.70 | -6.13 | MARKET: squeezed between $15-35 mass covers and $66-140 warrantied brands; vehicle-fit returns; safety-claim pressure |
 | P19 | 3 | 1 | 2 | U | U | 1 | 4 | 3 | 3 | 1 | 37.0 | 80% | 57.0 | 68.21 | 21.47 | -18.61 | MARKET+SEASON: US-warehouse makers sell direct at Target/Walmart $65-140 free ship; 26-47 lb returns; spring-only demand |
+| P21 | 3 | 1 | 3 | U | U | 3 | 3 | 4 | 4 | 1 | 45.0 | 80% | 65.0 | 29.73 | 14.72 | -6.20 | ANCHOR+ECONOMICS: Walmart C4Labs tower+tray $34.99 (58% of price), generics $10-25; base landed $37 > $26.81 buy-box |
+| P22 | 3 | 1 | 4 | U | U | 2 | 4 | 3 | 4 | 1 | 47.0 | 80% | 67.0 | 40.96 | 21.49 | -8.75 | ANCHOR+ECONOMICS: Crosley solid-wood crate $25-45 at Target/Walmart/Home Depot (~7K Amazon reviews); base landed $39 > $35.56 |
+| P23 | 3 | 1 | 3 | U | U | 3 | 4 | 3 | 4 | 1 | 46.0 | 80% | 66.0 | 43.42 | 26.15 | -16.19 | ANCHOR: Donner DB-2 $44.61 (4,397 ratings) at 50% of price; Pedaltrain/Gator own $100-140 tier |
+| P24 | 3 | 0 | 5 | U | U | 3 | 4 | 3 | 4 | 1 | 50.0 | 80% | 70.0 | 48.07 | 38.89 | 21.59 | ANCHOR: same weight-activated mechanism $22-36 at Walmart/Home Depot (31-51% of price); Brome owns premium and is also at big box |
+| P25 | 2 | 1 | 0 | U | U | 1 | 0 | 3 | 3 | 1 | 20.0 | 80% | 40.0 | 12.57 | -9.26 | -54.21 | ECONOMICS: US-warehouse sellers retail the same kit at $121-135; lowest landed $106 > $88.08 buy-box; heavy, seasonal |
+| P26 | 3 | 1 | 4 | U | U | 1 | 4 | 3 | 3 | 1 | 43.0 | 80% | 63.0 | 49.34 | 27.89 | 2.79 | ANCHOR: Walmart Yaheetech $49.99, Target VEVOR $54.99 (56% of price); Amazon leaders ~10K ratings |
+| P27 | 2 | 2 | 2 | U | U | 3 | 2 | 3 | 4 | 1 | 38.0 | 80% | 58.0 | 37.00 | 7.33 | -23.01 | ECONOMICS: all-wood set lands ~$53 vs $35.56 buy-box; combos $20-50 at Walmart/Amazon/eBay; Knit Picks $65.99 |
+| P28 | 2 | 1 | 3 | U | U | 2 | 4 | 3 | 4 | 1 | 41.0 | 80% | 61.0 | 45.00 | 20.47 | -36.83 | ANCHOR: wooden floor stands $24-43 at Walmart (ratings unconfirmed); base landed $40 > $35.56 |
+| P29 | 4 | 0 | 5 | U | U | 3 | 4 | 3 | 3 | 1 | 51.0 | 80% | 71.0 | 29.53 | 21.09 | -0.83 | ANCHOR: 2-stone kits $24.69 Walmart, $31.95 Target 3P, Sharp Pebble ~$39 (~11K ratings); base landed $22 > $18.05 |

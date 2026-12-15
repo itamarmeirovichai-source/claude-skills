@@ -1,6 +1,26 @@
 # 01 · Owner brief and decision register
 
-Latest: **run 2** · 2026-12-15 · US · USD. **Authorized spend: $0.** Nothing was sent, published or bought. Run 1 brief kept below for history.
+Latest: **run 3** · 2026-12-15 · US · USD. **Authorized spend: $0.** Nothing was sent, published or bought. Runs 1–2 kept below for history.
+
+## תדריך ריצה 3 (עברית)
+
+**ההחלטה:** עדיין לא להשיק. בחרת B2, סבב נוסף של סינון מוצרי קטלוג, אז נבדקו 9 מוצרים בנישות תחביב ומומחים: מגדל קוביות למשחקי תפקידים, ארגז לתקליטים, לוח לפדלים של גיטרה, מאכיל ציפורים נגד סנאים, ערכת כוורת למתחילים, מעמד לתיקון אופניים, מתקן לליפוף צמר, מעמד לרקמה ואבן השחזה.
+- **כל ה-9 נדחו.** ב-7 מהם רשת גדולה או אמזון כבר מוכרות משהו דומה ב-31% עד 60% מהמחיר שלנו. בשניים האחרים העלות שלנו גבוהה מהמותר. בערכת הכוורת, הספקים עצמם מוכרים את אותה ערכה בערך במחיר שלנו.
+- **בשלושת הסבבים יחד:** 28 מוצרים נבדקו, ואף אחד לא עבר.
+- **הכלכלה הכי טובה בסבב הזה:** מאכיל הציפורים, עם תרומה של כ-39 דולר להזמנה. אבל Walmart מוכרת מאכיל דומה בכ-22 דולר, בערך כמה שהוא עולה לנו עד הלקוח.
+
+**ההמלצה שלי (D9):** לעצור את דרופשיפינג הקטלוג (C). אחרי 28 בדיקות, אותן שתי בעיות חוזרות בכל פעם. החלופה היחידה שבה אנחנו שולטים במשהו שמתחרים לא יכולים פשוט להעתיק היא מוצר במותג פרטי (D). הצעד הראשון שם הוא בדיקה ללא עלות, אבל זה עסק אחר, עם מלאי והון בסיכון. אני לא ממליץ על סבב סינון נוסף (B3), ואני לא יכול להבטיח מכירות או רווח. פירוט בקובץ 13.
+
+## Run 3 decision (English)
+
+| Item | Value |
+|---|---|
+| Recommendation | **Do not launch. Stop catalog dropshipping (D9 = C).** 28 products across three runs, 0 pass |
+| Strongest reason | Specialist niches did not escape the big-box anchor: 7 of 9 have a mass-retailer or Amazon equivalent at 31–60% of our price; the other two fail the buy-box (file 13 §2) |
+| Best unit economics | P24 bird feeder, base C $38.89, but Walmart sells an equivalent for about our delivered cost (~$22) |
+| Alternative | D: zero-spend validation of a private-label product (P14 wood desk set, or a differentiated P24); inventory and capital at risk later |
+
+---
 
 ## תדריך ריצה 2 (עברית)
 
@@ -105,4 +125,6 @@ Also helpful, but not blocking: your jurisdiction and entity (for policies), and
 | D7 | 2026-12-15 | Owner: "whatever brings the most total profit" → run A + B in parallel at $0 | owner (delegated) | file 12 | done |
 | D4' | 2026-12-15 | P10R HOLD → REJECT (Target acacia box) | run 2 | file 12 §2 | proposed |
 | D3' | 2026-12-15 | P12–P19 → REJECT (P14 rejected as dropshipping only) | run 2 | file 12, model/ | proposed (owner may challenge) |
-| D8 | 2026-12-15 | Next step: C stop catalog dropshipping (recommended) / D zero-spend private-label validation / B2 another screen | **pending owner** | file 12 §6 | open |
+| D8 | 2026-12-15 | Next step: C stop (recommended) / D private-label validation / B2 another screen | **owner chose B2** | file 12 §6 | done |
+| D3'' | 2026-12-15 | P21–P29 → REJECT (Step 0 anchor/buy-box gate) | run 3 | file 13, model/ | proposed (owner may challenge) |
+| D9 | 2026-12-15 | Next step: C stop catalog dropshipping (recommended) / D zero-spend private-label validation / B3 another screen (not recommended) | **pending owner** | file 13 §3 | open |
