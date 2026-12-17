@@ -19,7 +19,8 @@
   "D7": "owner delegated: \"whatever brings the most total profit\" -> A+B in parallel at $0",
   "D8": "B2: another catalog screen (owner, 2026-12-15)",
   "D9": "owner asked to change the filter: absence-first map (run 4)",
-  "D10": "stop catalog dropshipping; skip run-4 phase 2; start zero-cost private-label test"
+  "D10": "stop catalog dropshipping; skip run-4 phase 2; start zero-cost private-label test",
+  "D12": "if Keyword Planner fails the file 15 section 7 threshold: look for another product (not just stop); $0, no contact (owner, 2026-12-17)"
  },
  "input_versions_sha256_16": {
   "evidence/official_sources.md": "797a13adc86d3e67",
@@ -111,7 +112,7 @@
   "failed_tests": []
  },
  "last_successful_step": "private label check 2, desk-research half: no public demand signal for the trio (criteria A/B not met), 2026-12-17",
- "next_safe_task": "Owner runs Keyword Planner with the terms and pre-set threshold in file 15 section 7 (signal = a set-intent term at 1K-10K or more; otherwise stop the desk set). Check 3: Vietnam duty question for a broker (owner sends). Before tooling: view USD1112102S1 and USD1117103S1 drawings; attorney clearance.",
+ "next_safe_task": "Owner runs Keyword Planner with the terms and pre-set threshold in file 15 section 7 (signal = a set-intent term at 1K-10K or more; otherwise stop the desk set and, per D12, search for another private-label product). Check 3: Vietnam duty question for a broker (owner sends). Before tooling: view USD1112102S1 and USD1117103S1 drawings; attorney clearance.",
  "blockers": {
   "live data": "no store and no de-identified exports (owner)",
   "supplier quotes": "P10R inquiries withdrawn (P10R REJECT); factory MOQ quotes only if D8 = D (owner sends)",

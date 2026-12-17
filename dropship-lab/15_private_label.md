@@ -123,5 +123,6 @@ Run US, last 12 months, for: `wooden desk set`, `wood desk accessories set`, `ma
 - **Signal = at least one *set-intent* term** (the first four, or `desk setup bundle`) **in the 1K–10K monthly range or higher.** Free accounts show ranges, not exact numbers, so the threshold is a range.
 - The single-piece terms (monitor stand, cable box, under-desk drawer) are for sizing only and cannot pass the gate on their own.
 - If no set-intent term reaches 1K–10K: **stop the desk set.** A documented rejection counts as a successful outcome under the brief. I would not switch to selling the pieces separately, because that is exactly what Target, Walmart and Amazon already do cheaply (runs 1–4).
+- **Owner decision D12 (2026-12-17):** if the threshold fails, look for another private-label product rather than stopping. Lesson for that search: start from a demand signal for the *exact form* we would sell, then check that big-box retailers do not sell it. The desk set was picked the other way round (absent first, demand after) and failed on demand.
 
 Check 2 status: **desk-research half failed; Keyword Planner half pending (owner).** Check 3 (duty) still pending. No RFQ will be drafted until both pass.

@@ -62,6 +62,7 @@ Machine-readable checkpoint: `checkpoint.json` (scope, owner decisions, input ha
 | 34 | PL | file 15, 01, README, checkpoint | brief | written | — | owner: next zero-cost checks |
 | 35 | PL | design-patent scan (patent_scan_M) | owner: "להריץ" relayed from another chat; also within the master prompt's public-source scope | ~20 patents viewed; risk MED / MED / LOW–MED; 2 new cable-box patents unviewed; USD782287S1 status re-verified | — | attorney clearance before tooling |
 | 36 | PL | public demand check (demand_N), criteria pre-set | owner: "לבדוק עכשיו" relayed from another chat | A not met, B not met strictly, C partial; 3 claims re-verified on live pages; Reddit/Trends blocked | — | owner: Keyword Planner with pre-set threshold (file 15 §7) |
+| 37 | PL | record D12 | owner: relayed answer (Allow) from another chat | if KP fails → another product, $0, no contact | — | owner: run Keyword Planner |
 
 
 ## Restart instructions (next run)
