@@ -140,3 +140,4 @@ Also helpful, but not blocking: your jurisdiction and entity (for policies), and
 | D10 | 2026-12-15 | Stop catalog dropshipping; skip run-4 phase 2; start zero-cost private-label test | **owner** ("כן, תשלח", via another chat) | file 15 | active |
 | D11 | 2026-12-15 | Private-label pick: matched wood desk set; gate = landed ≤ $59 base + one demand signal | this run | file 15 §4–7 | proposed; at risk after the 2026-12-17 demand check (no public signal); Keyword Planner decides |
 | D12 | 2026-12-17 | If Keyword Planner fails the set-intent threshold: look for another private-label product instead of stopping | owner (relayed from another chat) | file 15 §7 | decided (conditional) |
+| D13 | 2026-12-17 | After ~112 ideas and 0 clean passes: stop, or change a constraint (own audience / lower CAC, non-China sourcing, owner-known niche) | lead recommends changing a constraint or stopping; not another round under the same constraints | file 15 §8 | pending (owner) |

@@ -126,3 +126,40 @@ Run US, last 12 months, for: `wooden desk set`, `wood desk accessories set`, `ma
 - **Owner decision D12 (2026-12-17):** if the threshold fails, look for another private-label product rather than stopping. Lesson for that search: start from a demand signal for the *exact form* we would sell, then check that big-box retailers do not sell it. The desk set was picked the other way round (absent first, demand after) and failed on demand.
 
 Check 2 status: **desk-research half failed; Keyword Planner half pending (owner).** Check 3 (duty) still pending. No RFQ will be drafted until both pass.
+
+## 8. Update 2026-12-17: alternatives, demand-first (owner: "להתחיל עכשיו", D12)
+
+Evidence: `evidence/pl_candidates_O.md` (hobby, workshop, garden, outdoor, fitness: 22 ideas) and `evidence/pl_candidates_P.md` (home, pets, travel, office: 20 ideas). $0, nobody contacted, no block bypassed. Most figures are REPORTED from search snippets; Amazon and Walmart were snippets only.
+
+**Method (gates fixed before the search):**
+1. **Demand:** the exact product form at $60–200, with one listing of ≥300 reviews or two independent sellers with ≥100 each.
+2. **Absence:** no Walmart, Target, IKEA or Amazon equivalent with ≥50 reviews at ≤60% of our price.
+3. **Delivered cost** (factory, sea freight, duty, 3PL, last-mile) within the CAC $25 ceiling.
+
+| Funnel (42 ideas) | Home/pets/travel (P) | Hobby/garden/outdoor (O) | Total |
+|---|---|---|---|
+| Failed step 1, demand | 11 | 17 | 28 |
+| Failed step 2, cheap equivalent | 6 | 4 | 10 |
+| Failed step 3, delivered cost | 3 | 0 | 3 |
+| Conditional survivor | 0 | 1 (broadfork) | 1 |
+
+The two agents' own tallies were off by two each; I corrected them from their funnel tables.
+
+**The one conditional survivor: 5-tine steel broadfork at $129.99**
+- **Demand is not proven by the pre-set rule.** Home Depot shows 103 reviews (REPORTED). The only ≥300 figure is ~604 on Desertcart, a cross-border reseller that probably mirrors Amazon. I re-ran the search myself and saw the same: 604 on Desertcart, 61–70 at Tractor Supply, no Amazon count in snippets. The Amazon count for the reference product (listing B01DLTMZPE) would settle it; you can read it in your own browser for free.
+- **Even if demand passes, I do not recommend it.** Base delivered cost $82.85 against an $88.13 ceiling leaves about **$5 per order after CAC $25** (CALCULATED from the agent's ASSUMED cost lines). The high case loses money. We would be one more China-made copy against at least five already listed at $38–107, competing with a "Made in USA" brand at the same price. It is a 12 lb, 4 ft parcel with spring-only demand and reports of bent tines and broken welds.
+- Illustrative scale: 300 units × ~$5 ≈ **$1.5k** before fixed costs, with roughly $15–25k of inventory and freight at risk. Not a good bet.
+
+**Near-misses worth knowing**
+- **Folding elevated dog bath tub:** strong demand (~3,000–5,000 Amazon ratings at $125–175), but base delivered cost $106 against an $88 ceiling, mainly sea freight on a bulky carton. Listings also claim a patented folding mechanism.
+- **Push garden seeder:** strong demand (EarthWay ~1,964 ratings at $104–170). The agent rejected it at a $129.99 price because a VEVOR copy sits at $74.99. At EarthWay's own $103.99 the copy is at 72% and would pass step 2 by the letter. Step 3 was not run, the factory price is unknown, and it needs molded hopper tooling. We would be a copy of EarthWay at EarthWay's price, so I did not pursue it.
+
+**The pattern across all five rounds (~112 ideas, 0 clean passes)**
+- Proven demand at $60–200 almost always attracts a cheap Amazon or Walmart copy.
+- Where no cheap copy exists, the item is usually bulky, and sea freight plus the large-parcel last-mile eats the margin.
+- The two together leave a very small window for a new store that buys customers at ~$25 each and imports from China at 25–40% duty.
+
+The binding constraint is the **business model**, not the product search. A further product round under the same constraints is unlikely to change the answer. What could change it is a different constraint:
+- **lower CAC**, from an audience or content channel the owner already has;
+- **non-China or US sourcing**, which removes the duty and gives a "made in" story;
+- **a niche the owner knows personally**, where trust and content replace paid ads.

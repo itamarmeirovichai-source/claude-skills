@@ -15,7 +15,7 @@
   "owner_contact": "UNKNOWN",
   "budgets": "UNSET (=0)",
   "product_selection": "none",
-  "pending": "none blocking; next zero-cost checks in file 15 §5; supplier contact only with owner approval",
+  "pending": "D13: after ~112 ideas with 0 clean passes, owner chooses: stop, or change a constraint (own audience/lower CAC, non-China sourcing, owner-known niche); the desk set still awaits Keyword Planner",
   "D7": "owner delegated: \"whatever brings the most total profit\" -> A+B in parallel at $0",
   "D8": "B2: another catalog screen (owner, 2026-12-15)",
   "D9": "owner asked to change the filter: absence-first map (run 4)",
@@ -39,7 +39,9 @@
   "evidence/absence_map_K.md": "f83a4fda30369a5d",
   "evidence/private_label_L.md": "43e50672e66b4b88",
   "evidence/patent_scan_M.md": "a863d472135d5692",
-  "evidence/demand_N.md": "bf6e69fde737d4a7"
+  "evidence/demand_N.md": "bf6e69fde737d4a7",
+  "evidence/pl_candidates_O.md": "bafe9ec3fdc1b552",
+  "evidence/pl_candidates_P.md": "94cceaf534a25359"
  },
  "evidence_ids": [
   "V01-V08 (companion/metadata)",
@@ -50,7 +52,8 @@
   "products_A/B/C evidence files",
   "products_D/E/F evidence files (run 2)",
   "products_G/H/I evidence files (run 3)",
-  "demand_N (public demand check, 2026-12-17)"
+  "demand_N (public demand check, 2026-12-17)",
+  "pl_candidates_O/P (demand-first private-label round, 42 ideas, 2026-12-17)"
  ],
  "verdicts": {
   "P01": "REJECT",
@@ -85,7 +88,8 @@
   "PL1_matched_wood_desk_set": "PICK (gate: landed <= $59 base + one demand signal)",
   "PL2_sprinter_panels": "NOT PICKED (already sold in this form; cost unquoted)",
   "PL3_chinchilla_bundle": "NOT PICKED (negative after CAC $25 in base case)",
-  "PL1": "PICK, at risk: check 2 desk research failed; Keyword Planner decides"
+  "PL1": "PICK, at risk: check 2 desk research failed; Keyword Planner decides",
+  "PL4": "broadfork: conditional survivor, NOT RECOMMENDED (~$5/order after CAC $25 base; demand rule unverified)"
  },
  "key_assumptions": [
   "one order = one new customer",
@@ -111,8 +115,8 @@
   "econ_selftest": "PASS",
   "failed_tests": []
  },
- "last_successful_step": "private label check 2, desk-research half: no public demand signal for the trio (criteria A/B not met), 2026-12-17",
- "next_safe_task": "Owner runs Keyword Planner with the terms and pre-set threshold in file 15 section 7 (signal = a set-intent term at 1K-10K or more; otherwise stop the desk set and, per D12, search for another private-label product). Check 3: Vietnam duty question for a broker (owner sends). Before tooling: view USD1112102S1 and USD1117103S1 drawings; attorney clearance.",
+ "last_successful_step": "demand-first private-label round: 42 ideas, 0 clean passes, 1 conditional (broadfork, not recommended), 2026-12-17",
+ "next_safe_task": "Await owner D13. Desk set: owner runs Keyword Planner (file 15 section 7). Broadfork: owner may read the Amazon review count for B01DLTMZPE, but it is not recommended either way.",
  "blockers": {
   "live data": "no store and no de-identified exports (owner)",
   "supplier quotes": "P10R inquiries withdrawn (P10R REJECT); factory MOQ quotes only if D8 = D (owner sends)",
