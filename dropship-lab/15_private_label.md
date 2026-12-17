@@ -96,3 +96,32 @@ Evidence: `evidence/patent_scan_M.md`. This is a free scan of public pages, **no
 3. A patent attorney clearance search on our final drawings.
 
 Check 1 is **passed provisionally**: no blocker found, with the design constraints above. Checks 2 and 3 of §5 are next: demand for the trio needs Keyword Planner in your own free account, and the duty question needs a broker that you send it to.
+
+## 7. Update 2026-12-17: public demand check (check 2 of §5, desk-research half)
+
+Evidence: `evidence/demand_N.md`. Public sources only, $0, nobody contacted. The pass criteria were written **before** the search, so the result could not be read to fit. Reddit was refused by the search tool, Google Trends returned 429, and Grovemade and Newegg returned 403. No block was bypassed. Amazon, Walmart, Etsy and Target were seen through search snippets only.
+
+I checked three claims myself on the live pages:
+- Woodcessories Desk Bundle Small: €179.90, product shows "No reviews".
+- Oakywood under-desk tray: powder-coated steel, $109 / $142.
+- Oakywood Desk Shelf Bundle: no bundle-level review count visible.
+
+| Criterion (set in advance) | Result |
+|---|---|
+| **A.** A wood bundle with ≥2 of our 3 pieces, $100–200, ≥50 reviews **on the bundle** | **Not met.** The nearest, Oakywood's shelf + drawer bundle, costs $245–299 and shows no bundle reviews. Woodcessories' €179.90 bundle shows "No reviews". |
+| **B.** ≥3 independent forum or editorial items seeking or recommending a matching wood desk set | **Not met, strictly.** One review recommends NOOE's $395 walnut set. One design-blog concept was found, availability unknown. One reader wanted a shelf to match a desk, which is not an accessory set. Four items point the other way: price-sensitive DIY, "wood tones need not match", and a gift guide mocking cable organizers. Reddit unchecked (blocked). |
+| **C (against us).** An Amazon or Etsy wood bundle comparable to the trio at ≤ $90 | **Partial.** An Etsy walnut stand with a *metal* under-desk drawer starts at $39–52+ (full-set price unknown, 136 reviews, REPORTED). No cable box + riser + tray bundle exists at any price. |
+
+**What this changes (CALCULATED / judgment, not evidence)**
+- **No demand signal for the trio** was found in public sources. The gate in §5 needs at least one. The pieces sell in volume separately: risers and cable boxes each have listings with 1,000+ ratings. The *set* is unproven.
+- **The piece meant to make us different is the weakest one.** The best wood under-desk drawer found has 28 ratings (REPORTED), against thousands for risers and cable boxes. The tray that makes the set unusual may also be the piece few people look for.
+- **The premium brands discount their bundles all the time.** Oakywood shows 11–25% off on every bundle with inconsistent prices; Woodcessories 18–27%. That is a sign that bundles need a push to sell, and it squeezes a $149 set from above.
+- **Absence of evidence is partly a blind spot.** Reddit and Trends were blocked. That is why Keyword Planner, in your own account, is now the deciding check.
+
+**Keyword Planner: the deciding test (threshold fixed now, ASSUMED)**
+Run US, last 12 months, for: `wooden desk set`, `wood desk accessories set`, `matching desk accessories`, `wood desk organizer set`, `wood monitor stand with drawer`, `desk setup bundle`, `wooden cable management box`, `under desk drawer wood`.
+- **Signal = at least one *set-intent* term** (the first four, or `desk setup bundle`) **in the 1K–10K monthly range or higher.** Free accounts show ranges, not exact numbers, so the threshold is a range.
+- The single-piece terms (monitor stand, cable box, under-desk drawer) are for sizing only and cannot pass the gate on their own.
+- If no set-intent term reaches 1K–10K: **stop the desk set.** A documented rejection counts as a successful outcome under the brief. I would not switch to selling the pieces separately, because that is exactly what Target, Walmart and Amazon already do cheaply (runs 1–4).
+
+Check 2 status: **desk-research half failed; Keyword Planner half pending (owner).** Check 3 (duty) still pending. No RFQ will be drafted until both pass.
