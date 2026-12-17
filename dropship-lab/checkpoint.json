@@ -2,7 +2,7 @@
  "project": "dropship-lab",
  "run": 3,
  "date": "2026-12-15",
- "state": "PRIVATE_LABEL_TEST",
+ "state": "STOPPED_DOCUMENTED",
  "scope": {
   "market": "US (provisional)",
   "currency": "USD",
@@ -15,12 +15,13 @@
   "owner_contact": "UNKNOWN",
   "budgets": "UNSET (=0)",
   "product_selection": "none",
-  "pending": "D13: after ~112 ideas with 0 clean passes, owner chooses: stop, or change a constraint (own audience/lower CAC, non-China sourcing, owner-known niche); the desk set still awaits Keyword Planner",
+  "pending": "none",
   "D7": "owner delegated: \"whatever brings the most total profit\" -> A+B in parallel at $0",
   "D8": "B2: another catalog screen (owner, 2026-12-15)",
   "D9": "owner asked to change the filter: absence-first map (run 4)",
   "D10": "stop catalog dropshipping; skip run-4 phase 2; start zero-cost private-label test",
-  "D12": "if Keyword Planner fails the file 15 section 7 threshold: look for another product (not just stop); $0, no contact (owner, 2026-12-17)"
+  "D12": "if Keyword Planner fails the file 15 section 7 threshold: look for another product (not just stop); $0, no contact (owner, 2026-12-17)",
+  "D13": "stop the product search; no new rounds; do not send the customs-broker question; $0, no contact (owner, 2026-12-17)"
  },
  "input_versions_sha256_16": {
   "evidence/official_sources.md": "797a13adc86d3e67",
@@ -88,7 +89,7 @@
   "PL1_matched_wood_desk_set": "PICK (gate: landed <= $59 base + one demand signal)",
   "PL2_sprinter_panels": "NOT PICKED (already sold in this form; cost unquoted)",
   "PL3_chinchilla_bundle": "NOT PICKED (negative after CAC $25 in base case)",
-  "PL1": "PICK, at risk: check 2 desk research failed; Keyword Planner decides",
+  "PL1": "CLOSED by owner stop (no public demand signal; Keyword Planner gate not run)",
   "PL4": "broadfork: conditional survivor, NOT RECOMMENDED (~$5/order after CAC $25 base; demand rule unverified)"
  },
  "key_assumptions": [
@@ -115,8 +116,8 @@
   "econ_selftest": "PASS",
   "failed_tests": []
  },
- "last_successful_step": "demand-first private-label round: 42 ideas, 0 clean passes, 1 conditional (broadfork, not recommended), 2026-12-17",
- "next_safe_task": "Await owner D13. Desk set: owner runs Keyword Planner (file 15 section 7). Broadfork: owner may read the Amazon review count for B01DLTMZPE, but it is not recommended either way.",
+ "last_successful_step": "documented stop recorded (file 15 section 9), 2026-12-17",
+ "next_safe_task": "None. Reopen only if the owner changes a base condition (own audience / lower CAC, non-China sourcing, owner-known niche); see file 15 section 9.",
  "blockers": {
   "live data": "no store and no de-identified exports (owner)",
   "supplier quotes": "P10R inquiries withdrawn (P10R REJECT); factory MOQ quotes only if D8 = D (owner sends)",

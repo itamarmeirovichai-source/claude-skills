@@ -1,6 +1,6 @@
 # dropship-lab: private research, planning and QA workspace
 
-Status (2026-12-15): **catalog dropshipping stopped** by the owner after 4 rounds (28 products screened + 39 mapped, 0 pass). Now: zero-cost **private-label** test, pick = matched wood desk set (file 15). Authorized spend: **$0**. Nothing in this folder is live, sent or published.
+Status (2026-12-17): **documented stop.** The owner stopped the product search after ~112 ideas in 6 rounds (catalog dropshipping, then private label) with 0 passing every gate. See file 15 §9. Authorized spend: **$0**. Nothing in this folder is live, sent or published.
 
 | File | Contents |
 |---|---|

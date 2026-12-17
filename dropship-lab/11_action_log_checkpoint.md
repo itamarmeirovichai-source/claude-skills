@@ -64,6 +64,7 @@ Machine-readable checkpoint: `checkpoint.json` (scope, owner decisions, input ha
 | 36 | PL | public demand check (demand_N), criteria pre-set | owner: "לבדוק עכשיו" relayed from another chat | A not met, B not met strictly, C partial; 3 claims re-verified on live pages; Reddit/Trends blocked | — | owner: Keyword Planner with pre-set threshold (file 15 §7) |
 | 37 | PL | record D12 | owner: relayed answer (Allow) from another chat | if KP fails → another product, $0, no contact | — | owner: run Keyword Planner |
 | 38 | PL | demand-first alternatives round (pl_candidates_O/P), gates pre-set | owner: "להתחיל עכשיו" relayed from another chat | 42 ideas: 28 fail demand, 10 fail absence, 3 fail cost, 1 conditional (broadfork, not recommended); agent tallies corrected; Desertcart/Amazon gap re-checked by search | — | owner: D13 |
+| 39 | STOP | documented stop (file 15 §9, README, 01, checkpoint) | owner: relayed answer (Allow) from another chat: stop, no new rounds, broker question not sent | state STOPPED_DOCUMENTED | — | none |
 
 
 ## Restart instructions (next run)

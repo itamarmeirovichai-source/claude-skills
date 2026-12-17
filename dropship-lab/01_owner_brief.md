@@ -1,6 +1,14 @@
 # 01 · Owner brief and decision register
 
-Latest: **run 3** · 2026-12-15 · US · USD. **Authorized spend: $0.** Nothing was sent, published or bought. Runs 1–2 kept below for history.
+Latest: **documented stop** · 2026-12-17 · US · USD. **Authorized spend: $0.** Nothing was sent, published or bought. Earlier briefs are kept below for history.
+
+## סיכום: עצירה מתועדת (עברית)
+
+**ההחלטה שלך:** עוצרים את חיפוש המוצר. לא מריצים סבבים נוספים, והשאלה לעמיל המכס לא נשלחת.
+- **מה נבדק:** כ-112 רעיונות ב-6 סבבים, דרופשיפינג מקטלוג ואחריו מותג פרטי. אף אחד לא עבר את כל השלבים.
+- **למה:** כשיש ביקוש מוכח, Walmart, Target ואמזון כבר מוכרים מוצר דומה בזול. כשאין עותק זול, המוצר בדרך כלל גדול, וההובלה והמכס אוכלים את הרווח. חנות חדשה שמשלמת כ-25 דולר על כל לקוח לא נכנסת בפער הזה.
+- **עלות:** 0 דולר. לא פנינו לאף אחד, לא קנינו ולא פרסמנו כלום.
+- **מה יכול להצדיק פתיחה מחדש:** קהל או ערוץ תוכן שכבר יש לך, ייצור בארה"ב או מחוץ לסין, או נישה שאתה מכיר אישית. הפירוט בקובץ 15, סעיף 9.
 
 ## עדכון: מותג פרטי (עברית)
 
@@ -138,6 +146,6 @@ Also helpful, but not blocking: your jurisdiction and entity (for policies), and
 | D3'' | 2026-12-15 | P21–P29 → REJECT (Step 0 anchor/buy-box gate) | run 3 | file 13, model/ | proposed (owner may challenge) |
 | D9 | 2026-12-15 | Next step after run 3 | owner: change the filter (run 4 absence map) | file 14 | done |
 | D10 | 2026-12-15 | Stop catalog dropshipping; skip run-4 phase 2; start zero-cost private-label test | **owner** ("כן, תשלח", via another chat) | file 15 | active |
-| D11 | 2026-12-15 | Private-label pick: matched wood desk set; gate = landed ≤ $59 base + one demand signal | this run | file 15 §4–7 | proposed; at risk after the 2026-12-17 demand check (no public signal); Keyword Planner decides |
-| D12 | 2026-12-17 | If Keyword Planner fails the set-intent threshold: look for another private-label product instead of stopping | owner (relayed from another chat) | file 15 §7 | decided (conditional) |
-| D13 | 2026-12-17 | After ~112 ideas and 0 clean passes: stop, or change a constraint (own audience / lower CAC, non-China sourcing, owner-known niche) | lead recommends changing a constraint or stopping; not another round under the same constraints | file 15 §8 | pending (owner) |
+| D11 | 2026-12-15 | Private-label pick: matched wood desk set; gate = landed ≤ $59 base + one demand signal | this run | file 15 §4–7, 9 | closed by the owner's stop (D13) |
+| D12 | 2026-12-17 | If Keyword Planner fails the set-intent threshold: look for another private-label product instead of stopping | owner (relayed from another chat) | file 15 §7 | superseded by D13 (stop) |
+| D13 | 2026-12-17 | After ~112 ideas and 0 clean passes: stop, or change a constraint (own audience / lower CAC, non-China sourcing, owner-known niche) | lead recommends changing a constraint or stopping; not another round under the same constraints | file 15 §8–9 | **decided: stop** (owner, 2026-12-17); no new rounds; broker question not sent |

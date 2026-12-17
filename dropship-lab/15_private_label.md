@@ -163,3 +163,23 @@ The binding constraint is the **business model**, not the product search. A furt
 - **lower CAC**, from an audience or content channel the owner already has;
 - **non-China or US sourcing**, which removes the duty and gives a "made in" story;
 - **a niche the owner knows personally**, where trust and content replace paid ads.
+
+## 9. Documented stop (owner decision D13, 2026-12-17)
+
+**Decision:** the owner stopped the product search. No new rounds. The customs-broker question is **not** sent. The desk set, the broadfork and every other candidate are closed. Keyword Planner is no longer needed for a gate. Spend was $0 throughout; nobody was contacted, and nothing was bought, published or sent.
+
+**What was tested:** about 112 ideas across 6 rounds: 28 catalog products screened, 39 mapped for absence, 3 private-label candidates, and 42 demand-first alternatives. **None passed every gate.**
+
+**Why it stopped (evidence, not opinion):**
+- **Catalog dropshipping:** Walmart, Target, IKEA or Amazon sold an equivalent at a price that left no room after realistic fees, refunds and a ~$15–25 cost per customer (runs 1–4).
+- **Private label:**
+  - The one form absent at big-box, the matched desk set, showed no public demand signal (§7).
+  - Where demand was proven, cheap copies already existed.
+  - Where no cheap copy existed, the item was bulky, and freight plus duty ate the margin (§8).
+
+**What would justify reopening (all owner decisions):**
+- **A lower-cost way to reach customers,** such as an audience or content channel the owner already has.
+- **US or non-China sourcing,** which removes the 25–40% duty and adds a "made in" story.
+- **A niche the owner knows personally.**
+
+If any of these changes, the routine, model and gates in this folder can be rerun as they are; start from `checkpoint.json`.
