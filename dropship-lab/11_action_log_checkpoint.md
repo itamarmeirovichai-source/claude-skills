@@ -60,6 +60,8 @@ Machine-readable checkpoint: `checkpoint.json` (scope, owner decisions, input ha
 | 32 | PL | 1 agent (private_label_L) | PL | 3 candidates; duty and 3PL rates REPORTED; hts.usitc.gov 403, not bypassed | — | broker confirmation of duty |
 | 33 | PL | margins via `econ.py` | PL | desk set base C $46.92; Sprinter $98.19 but present in form; chinchilla negative after CAC $25 | econ selftest PASS | real quotes |
 | 34 | PL | file 15, 01, README, checkpoint | brief | written | — | owner: next zero-cost checks |
+| 35 | PL | design-patent scan (patent_scan_M) | owner: "להריץ" relayed from another chat; also within the master prompt's public-source scope | ~20 patents viewed; risk MED / MED / LOW–MED; 2 new cable-box patents unviewed; USD782287S1 status re-verified | — | attorney clearance before tooling |
+
 
 ## Restart instructions (next run)
 

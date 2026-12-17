@@ -71,3 +71,28 @@ The desk set is the only candidate that is **absent in this form** at all three 
 4. **Only after 1–3 pass:** I draft RFQs for 2–3 factories (one finish, three pieces, 300-set MOQ, sample terms). The owner decides whether to send them.
 
 **Go/no-go gate before any money:** written factory quotes giving a base landed cost per set ≤ **$59**, **and** at least one demand signal for the trio. If either fails, stop. I cannot promise sales or profit.
+
+## 6. Update 2026-12-17: design-patent scan (check 1 of §5)
+
+Evidence: `evidence/patent_scan_M.md`. This is a free scan of public pages, **not legal advice and not exhaustive**.
+- Google Patents search pages returned empty, so hits came from patent-site web searches and from citation tables. Some patent pages returned 503 and Justia returned 403; no block was bypassed.
+- About 20 patents had their drawings viewed (OBSERVED); the rest are REPORTED.
+- I re-checked one key hit myself on its patent page: USD782287S1, "ornamental design for a cable management container", status Active, anticipated expiration 2032-03-28.
+
+| Piece | Closest active patents | Design features to avoid | Risk (provisional) |
+|---|---|---|---|
+| Cable box | USD782287S1 / USD803667S1 (to 2032): HIGH similarity if the box has rounded edges, U-notches at both ends and a lid slot. USD870536S1 (to 2034): MED | U-notches dropping from the top edge with rounded edges; I- or T-shaped end slots; two slots in the lid; hinged rounded lid on four round feet; keyhole, plus or diamond vents | **MED** |
+| Monitor riser | USD1045474S1 (to 2039) and USD1026000S1 (to 2039): MED–HIGH for a desk-width shelf on open frame legs, or two knobbed drawers | desk-width slab on open rectangular frame legs; twin drawers with side panels rising above the top; phone slot + pen groove + cup recess | **MED** (LOW–MED for a plain single-monitor shelf on two solid legs) |
+| Under-desk tray | USD764259S1 (to 2030), USD1034160S1 (to 2039): MED. Utility US9022329B2 (to 2031): LOW (its claim needs cable-wrap hooks) | tall back wall with centre notch and raised tabs; Z-shaped end brackets with oval holes; rows of floor slots; cable-wrap hooks | **LOW–MED** |
+
+**What this means for the set**
+- Nothing found blocks the idea. Each piece has designs to steer around.
+- The original Bluelounge CableBox design patents are reported expired, so that shape is public prior art patent-wise (trade dress not checked).
+- No matched desk-set design patent was found. A distinctive edge or joint detail shared by all three pieces could become **our own** design-patent filing (owner decision, costs money).
+
+**Still open before any tooling**
+1. Two 2026 cable-box design patents, USD1112102S1 and USD1117103S1, have titles matching ours, but their drawings could not be loaded. Someone must look at them.
+2. About 12 monitor-stand titles were seen only as REPORTED titles.
+3. A patent attorney clearance search on our final drawings.
+
+Check 1 is **passed provisionally**: no blocker found, with the design constraints above. Checks 2 and 3 of §5 are next: demand for the trio needs Keyword Planner in your own free account, and the duty question needs a broker that you send it to.

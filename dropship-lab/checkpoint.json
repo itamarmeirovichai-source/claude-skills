@@ -36,7 +36,8 @@
     "evidence/products_I.md": "3c04e18cdfb639d6",
     "evidence/absence_map_J.md": "4c85c383853adf74",
     "evidence/absence_map_K.md": "f83a4fda30369a5d",
-    "evidence/private_label_L.md": "43e50672e66b4b88"
+    "evidence/private_label_L.md": "43e50672e66b4b88",
+    "evidence/patent_scan_M.md": "a863d472135d5692"
   },
   "evidence_ids": [
     "V01-V08 (companion/metadata)",
@@ -96,7 +97,8 @@
     "Shopify Payments payout holds unknown",
     "demand evidence second-hand (Amazon/Trends blocked)",
     "videos not watched",
-    "IP checks preliminary only"
+    "IP checks preliminary only",
+    "design patents: cable box MED (USD782287S1/USD803667S1 to 2032), riser MED, tray LOW-MED; two 2026 cable-box designs unviewed"
   ],
   "tests": {
     "routine": "16/16 PASS",
@@ -104,8 +106,8 @@
     "econ_selftest": "PASS",
     "failed_tests": []
   },
-  "last_successful_step": "private-label test: 3 candidates evaluated, margins calculated, pick documented",
-  "next_safe_task": "Design-patent search (Google Patents), demand check for the trio, Vietnam duty question for a broker (owner sends). Then draft RFQs only if all pass.",
+  "last_successful_step": "private label check 1 (design-patent scan) passed provisionally, 2026-12-17",
+  "next_safe_task": "Check 2: demand for the trio (owner runs Keyword Planner; desk research on wood desk-set bundles). Check 3: Vietnam duty question for a broker (owner sends). Before tooling: view USD1112102S1 and USD1117103S1 drawings; attorney clearance.",
   "blockers": {
     "live data": "no store and no de-identified exports (owner)",
     "supplier quotes": "P10R inquiries withdrawn (P10R REJECT); factory MOQ quotes only if D8 = D (owner sends)",
