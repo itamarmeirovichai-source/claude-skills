@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; form-action 'none'; connect-src 'none'">
+<title>[STORE NAME] — private generic prototype</title>
+<style>
+  :root {
+    --ink: #1f2933; --muted: #52606d; --line: #d9e2ec; --bg: #ffffff; --soft: #f5f7fa;
+    --brand: #0f766e; --brand-ink: #ffffff; --warn-bg: #fef3c7; --warn-ink: #7c2d12;
+    --err: #b91c1c; --ok: #166534; --radius: 10px; --space: 16px;
+    --font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.5 var(--font); color: var(--ink); background: var(--bg); }
+  a { color: var(--brand); }
+  :focus-visible { outline: 3px solid #1d4ed8; outline-offset: 2px; }
+  main:focus, main:focus-visible { outline: none; }  /* programmatic focus target only */
+  .skip { position: absolute; left: -999px; top: 0; background: var(--ink); color: #fff; padding: 8px 12px; }
+  .skip:focus { left: 8px; z-index: 10; }
+  .banner { background: var(--warn-bg); color: var(--warn-ink); font-size: 14px; padding: 8px var(--space); text-align: center; }
+  header { display: flex; align-items: center; gap: 12px; padding: 12px var(--space); border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+  .logo { font-weight: 700; font-size: 18px; text-decoration: none; color: var(--ink); margin-right: auto; }
+  nav ul { list-style: none; display: flex; gap: 14px; margin: 0; padding: 0; flex-wrap: wrap; }
+  .search { display: flex; gap: 6px; width: 100%; }
+  .search input { flex: 1; min-width: 0; }
+  main { max-width: 960px; margin: 0 auto; padding: var(--space); }
+  footer { border-top: 1px solid var(--line); padding: var(--space); font-size: 14px; color: var(--muted); }
+  footer ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 12px; }
+  h1 { font-size: 26px; line-height: 1.25; margin: 8px 0 12px; }
+  h2 { font-size: 20px; margin: 24px 0 8px; }
+  .ph { background: var(--warn-bg); color: var(--warn-ink); border: 1px dashed var(--warn-ink); border-radius: 4px; padding: 0 4px; font-weight: 600; }
+  .btn { display: inline-block; background: var(--brand); color: var(--brand-ink); border: 0; border-radius: var(--radius); padding: 12px 18px; font: inherit; font-weight: 600; cursor: pointer; text-decoration: none; min-height: 44px; }
+  .btn.secondary { background: var(--soft); color: var(--ink); border: 1px solid var(--line); }
+  .btn[disabled] { background: #9aa5b1; cursor: not-allowed; }
+  input, select { font: inherit; padding: 10px; border: 1px solid #7b8794; border-radius: 6px; min-height: 44px; }
+  label { display: block; font-weight: 600; margin: 12px 0 4px; }
+  .grid { display: grid; gap: var(--space); }
+  .media { aspect-ratio: 1 / 1; background: repeating-linear-gradient(45deg, var(--soft), var(--soft) 12px, #e4e7eb 12px, #e4e7eb 24px); border-radius: var(--radius); display: flex; align-items: center; justify-content: center; color: var(--muted); text-align: center; padding: 12px; }
+  .card { border: 1px solid var(--line); border-radius: var(--radius); padding: var(--space); }
+  .variants { border: 0; padding: 0; margin: 0; }
+  .variants label { display: inline-flex; align-items: center; gap: 6px; font-weight: 500; border: 1px solid var(--line); border-radius: 999px; padding: 8px 14px; margin: 4px 6px 0 0; }
+  .variants input { min-height: auto; }
+  .oos { color: var(--muted); text-decoration: line-through; }
+  .error { color: var(--err); font-weight: 600; }
+  .success { color: var(--ok); font-weight: 600; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; padding: 8px 4px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .qty { display: inline-flex; align-items: center; gap: 4px; }
+  .qty button { width: 44px; height: 44px; }
+  .totals td:last-child, .num { text-align: right; font-variant-numeric: tabular-nums; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  details { border-bottom: 1px solid var(--line); padding: 10px 0; }
+  summary { font-weight: 600; cursor: pointer; min-height: 32px; }
+  @media (min-width: 760px) {
+    .search { width: auto; }
+    .pdp { grid-template-columns: 1fr 1fr; }
+    .three { grid-template-columns: repeat(3, 1fr); }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="banner" role="note">PRIVATE GENERIC PROTOTYPE · no product selected · placeholders in <span class="ph">[BRACKETS]</span> · no tracking, no payment, nothing is submitted</div>
+<header>
+  <a class="logo" href="#/">[STORE NAME]</a>
+  <nav aria-label="Main"><ul>
+    <li><a href="#/">Home</a></li>
+    <li><a href="#/product">Product</a></li>
+    <li><a href="#/faq">FAQ</a></li>
+    <li><a href="#/cart" id="cartlink">Cart (<span id="cartcount">0</span>)</a></li>
+  </ul></nav>
+  <form class="search" role="search" id="searchform">
+    <label class="sr" for="q">Search this store</label>
+    <input id="q" name="q" type="search" placeholder="Search">
+    <button class="btn secondary" type="submit">Search</button>
+  </form>
+</header>
+<main id="main" tabindex="-1"></main>
+<div id="live" class="sr" aria-live="polite"></div>
+<footer>
+  <ul>
+    <li><a href="#/shipping">Shipping</a></li><li><a href="#/returns">Returns &amp; refunds</a></li>
+    <li><a href="#/contact">Contact</a></li><li><a href="#/privacy">Privacy</a></li><li><a href="#/terms">Terms</a></li>
+  </ul>
+  <p>Seller of record: <span class="ph">[LEGAL ENTITY NAME, JURISDICTION]</span>. Policies are drafts pending legal review.</p>
+</footer>
+
+<script>
+"use strict";
+// ---------------------------------------------------------------- catalog (illustrative)
+const ILLUSTRATIVE = "Illustrative number for testing cart math only — not a pricing decision.";
+const PRODUCT = {
+  id: "generic-1",
+  name: "[PRODUCT NAME]",
+  price: 24.00,               // ILLUSTRATIVE
+  variants: [
+    { id: "v1", label: "[VARIANT A]", stock: "in" },
+    { id: "v2", label: "[VARIANT B]", stock: "in" },
+    { id: "v3", label: "[VARIANT C]", stock: "out" }
+  ]
+};
+const SHIPPING = { flat: 4.95, freeOver: 40.00 };   // ILLUSTRATIVE
+const MAX_QTY = 10;
+
+// ---------------------------------------------------------------- state (memory only: no storage, no network)
+let cart = [];                 // {variantId, qty}
+let lastOrder = null;
+
+const money = n => "$" + n.toFixed(2);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const variant = id => PRODUCT.variants.find(v => v.id === id);
+function totals() {
+  const subtotal = cart.reduce((s, l) => s + l.qty * PRODUCT.price, 0);
+  const items = cart.reduce((s, l) => s + l.qty, 0);
+  const shipping = items === 0 ? 0 : (subtotal >= SHIPPING.freeOver ? 0 : SHIPPING.flat);
+  const r = x => Math.round(x * 100) / 100;
+  return { items, subtotal: r(subtotal), shipping: r(shipping), total: r(subtotal + shipping) };
+}
+function announce(msg) { document.getElementById("live").textContent = msg; }
+function renderCount() { document.getElementById("cartcount").textContent = totals().items; }
+
+// ---------------------------------------------------------------- pages
+const PAGES = {
+  "/": () => `
+    <h1>[ONE-LINE VALUE PROPOSITION: the problem, in the customer's words]</h1>
+    <p>[SHORT SUPPORTING SENTENCE — only claims linked to evidence in the claim ledger]</p>
+    <p><a class="btn" href="#/product">See the product</a></p>
+    <section class="grid three" aria-label="What to expect">
+      <div class="card"><h2>What it does</h2><p>[REALISTIC BENEFIT — no performance claims without evidence]</p></div>
+      <div class="card"><h2>What it doesn't do</h2><p>[KEY LIMITATION stated plainly]</p></div>
+      <div class="card"><h2>Delivery</h2><p>Usually arrives in <span class="ph">[X–Y BUSINESS DAYS — only after sample shipments observed]</span>. See <a href="#/shipping">shipping</a>.</p></div>
+    </section>
+    <h2>Reviews</h2>
+    <p>No reviews yet. We will only show reviews from verified buyers of this store.</p>`,
+
+  "/product": () => {
+    const t = PRODUCT.variants.map((v, i) => `
+      <label class="${v.stock === "out" ? "oos" : ""}">
+        <input type="radio" name="variant" value="${v.id}" ${v.stock === "out" ? "disabled" : ""} ${i === 0 ? "checked" : ""}>
+        ${esc(v.label)}${v.stock === "out" ? " — out of stock" : ""}
+      </label>`).join("");
+    return `
+    <div class="grid pdp">
+      <div class="media" role="img" aria-label="Image placeholder">[PRODUCT PHOTO — must show the actual item supplied; owner-shot or licensed]</div>
+      <div>
+        <h1>${esc(PRODUCT.name)}</h1>
+        <p><strong class="num" id="price">${money(PRODUCT.price)}</strong> <small>(${ILLUSTRATIVE})</small></p>
+        <form id="addform" novalidate>
+          <fieldset class="variants"><legend><strong>Choose [OPTION NAME]</strong></legend>${t}</fieldset>
+          <label for="qty">Quantity</label>
+          <input id="qty" type="number" inputmode="numeric" min="1" max="${MAX_QTY}" value="1" aria-describedby="qtyerr">
+          <p id="qtyerr" class="error" role="alert"></p>
+          <button class="btn" type="submit" id="addbtn">Add to cart</button>
+        </form>
+        <h2>What's included</h2><ul><li>[ITEM AND QUANTITY IN THE BOX]</li><li>[ANY ACCESSORIES — or "nothing else"]</li></ul>
+        <h2>Specifications</h2>
+        <table><tbody>
+          <tr><th scope="row">Dimensions</th><td>[FROM SAMPLE MEASUREMENT, not supplier listing]</td></tr>
+          <tr><th scope="row">Materials</th><td>[FROM SUPPLIER WRITTEN SPEC — verified on sample]</td></tr>
+          <tr><th scope="row">Weight</th><td>[MEASURED]</td></tr>
+          <tr><th scope="row">Ships from</th><td>[WAREHOUSE COUNTRY]</td></tr>
+        </tbody></table>
+        <h2>Limitations</h2><ul><li>[DOES NOT FIT … / NOT SUITABLE FOR …]</li><li>[CARE / DURABILITY LIMITS]</li></ul>
+        <h2>How to use</h2><ol><li>[STEP 1 — verified on sample]</li><li>[STEP 2]</li></ol>
+        <h2>Total cost</h2>
+        <p>Price ${money(PRODUCT.price)} + shipping ${money(SHIPPING.flat)} (free over ${money(SHIPPING.freeOver)}). Sales tax, if any, is calculated at checkout. No import fees are charged to you <span class="ph">[CONFIRM: duties paid by merchant]</span>.</p>
+      </div>
+    </div>`;
+  },
+
+  "/cart": () => {
+    if (cart.length === 0) return `<h1>Your cart</h1><p id="empty">Your cart is empty.</p><p><a class="btn" href="#/product">Browse the product</a></p>`;
+    const t = totals();
+    const rows = cart.map(l => `
+      <tr>
+        <td>${esc(PRODUCT.name)}<br><small>${esc(variant(l.variantId).label)}</small></td>
+        <td><span class="qty">
+          <button class="btn secondary" data-act="dec" data-v="${l.variantId}" aria-label="Decrease quantity of ${esc(variant(l.variantId).label)}">−</button>
+          <span aria-label="Quantity">${l.qty}</span>
+          <button class="btn secondary" data-act="inc" data-v="${l.variantId}" aria-label="Increase quantity of ${esc(variant(l.variantId).label)}" ${l.qty >= MAX_QTY ? "disabled" : ""}>+</button>
+        </span><br><button class="btn secondary" data-act="rm" data-v="${l.variantId}">Remove</button></td>
+        <td class="num">${money(l.qty * PRODUCT.price)}</td>
+      </tr>`).join("");
+    return `<h1>Your cart</h1>
+      <table aria-describedby="carttotals"><thead><tr><th>Item</th><th>Qty</th><th class="num">Line total</th></tr></thead><tbody>${rows}</tbody></table>
+      <table class="totals" id="carttotals"><tbody>
+        <tr><td>Subtotal</td><td id="subtotal">${money(t.subtotal)}</td></tr>
+        <tr><td>Shipping ${t.shipping === 0 ? "(free over " + money(SHIPPING.freeOver) + ")" : ""}</td><td id="shipping">${money(t.shipping)}</td></tr>
+        <tr><td>Estimated tax</td><td>Calculated at checkout</td></tr>
+        <tr><th>Total before tax</th><th id="total" class="num">${money(t.total)}</th></tr>
+      </tbody></table>
+      <p><small>${ILLUSTRATIVE}</small></p>
+      <p><a class="btn" href="#/checkout">Continue to mock checkout</a></p>`;
+  },
+
+  "/checkout": () => cart.length === 0 ? `<h1>Checkout</h1><p>Your cart is empty. <a href="#/product">Add an item</a> first.</p>` : `
+    <h1>Mock checkout</h1>
+    <p class="card"><strong>Prototype only.</strong> Nothing is sent anywhere and no payment is collected. A live store uses Shopify's own checkout, which must be tested separately by the owner.</p>
+    <form id="checkoutform" novalidate>
+      <div id="formerr" class="error" role="alert"></div>
+      <label for="email">Email</label><input id="email" type="email" autocomplete="off" required aria-describedby="email-e"><p id="email-e" class="error"></p>
+      <label for="fullname">Full name</label><input id="fullname" type="text" autocomplete="off" required aria-describedby="fullname-e"><p id="fullname-e" class="error"></p>
+      <label for="zip">ZIP code (US)</label><input id="zip" type="text" inputmode="numeric" autocomplete="off" required aria-describedby="zip-e"><p id="zip-e" class="error"></p>
+      <p><input type="checkbox" id="terms" style="min-height:auto"> <label for="terms" style="display:inline">I have read the <a href="#/shipping">shipping</a> and <a href="#/returns">returns</a> policies</label></p><p id="terms-e" class="error"></p>
+      <p>Order total before tax: <strong id="cototal">${money(totals().total)}</strong></p>
+      <button class="btn" type="submit">Place mock order</button>
+    </form>`,
+
+  "/confirmation": () => !lastOrder ? `<h1>No order</h1><p>No mock order has been placed.</p>` : `
+    <h1>Mock order received</h1>
+    <p class="success">This is a simulated confirmation with fictional data. No order exists.</p>
+    <p>Reference: <strong id="orderref">${esc(lastOrder.ref)}</strong></p>
+    <p>Items: ${lastOrder.items} · Total before tax: <strong id="conftotal">${money(lastOrder.total)}</strong></p>
+    <p>What happens next in a live store: payment reported → supplier accepts → label created → carrier scan → delivered. We will only say "shipped" after the carrier has scanned the parcel.</p>`,
+
+  "/faq": () => `<h1>FAQ</h1>
+    <details><summary>When will my order arrive?</summary><p><span class="ph">[RANGE FROM OBSERVED SAMPLE SHIPMENTS]</span>. If we can't ship by the date we gave you, we'll tell you and you can cancel for a full refund.</p></details>
+    <details><summary>Where does it ship from?</summary><p>From <span class="ph">[WAREHOUSE COUNTRY]</span> via a fulfillment partner.</p></details>
+    <details><summary>Will it fit my [SPACE/ITEM]?</summary><p>Check the measurements under Specifications. <span class="ph">[FIT GUIDANCE FROM SAMPLE]</span></p></details>
+    <details><summary>Can I return it?</summary><p>See <a href="#/returns">Returns &amp; refunds</a>.</p></details>
+    <details><summary>Are the reviews real?</summary><p>We only show reviews from verified buyers of this store. We don't copy reviews from other sites.</p></details>`,
+
+  "/shipping": () => `<h1>Shipping policy (draft)</h1>
+    <p>Processing time: <span class="ph">[X BUSINESS DAYS — supplier written terms + observed samples]</span>. Transit: <span class="ph">[Y–Z BUSINESS DAYS]</span>. We ship to <span class="ph">[US STATES / EXCLUSIONS]</span>.</p>
+    <p>Cost: ${money(SHIPPING.flat)} flat, free over ${money(SHIPPING.freeOver)} (illustrative). You will not pay import fees <span class="ph">[CONFIRM]</span>.</p>
+    <p>If your order is delayed past the date we gave you, we will email you with a new date and the option to cancel for a full refund.</p>
+    <p>Orders are fulfilled by a third-party partner and may ship from <span class="ph">[COUNTRY]</span>. <span class="ph">[LEGAL REVIEW]</span></p>`,
+
+  "/returns": () => `<h1>Returns &amp; refunds (draft)</h1>
+    <p>Window: <span class="ph">[N] days from delivery</span>. Condition: <span class="ph">[UNUSED / ANY]</span>. Return shipping paid by: <span class="ph">[CUSTOMER / US — decide]</span>. Return address: <span class="ph">[US RETURN ADDRESS — must exist before launch]</span>.</p>
+    <p>Damaged or wrong item: send a photo within <span class="ph">[N] days</span> and we'll replace or refund. Refunds go to the original payment method and we'll confirm when issued.</p>
+    <p>Our obligations to you don't depend on whether our supplier reimburses us. <span class="ph">[LEGAL REVIEW]</span></p>`,
+
+  "/contact": () => `<h1>Contact</h1>
+    <p>Email: <span class="ph">[SUPPORT EMAIL]</span> · Response time: <span class="ph">[e.g. within 1 business day]</span></p>
+    <p>Business: <span class="ph">[LEGAL NAME, ADDRESS]</span></p>
+    <p>This prototype has no contact form, so nothing can be submitted.</p>`,
+
+  "/privacy": () => `<h1>Privacy policy (draft)</h1>
+    <p>We collect <span class="ph">[DATA LIST]</span> to process orders. We share your name and shipping address with our fulfillment partner <span class="ph">[PARTNER/COUNTRY]</span> to deliver your order. We use <span class="ph">[ANALYTICS/AD PIXELS — only with consent where required]</span>.</p>
+    <p><span class="ph">[JURISDICTION-SPECIFIC RIGHTS — legal review required]</span></p>`,
+
+  "/terms": () => `<h1>Terms of service (draft)</h1>
+    <p>Seller: <span class="ph">[LEGAL ENTITY]</span>. Governing law: <span class="ph">[JURISDICTION]</span>. <span class="ph">[LEGAL REVIEW REQUIRED — generated text is not legal advice]</span></p>`
+};
+
+const SEARCHABLE = ["/", "/product", "/faq", "/shipping", "/returns", "/contact", "/privacy", "/terms"];
+function searchPage(q) {
+  const term = q.trim().toLowerCase();
+  if (!term) return `<h1>Search</h1><p class="error">Enter a word to search.</p>`;
+  const hits = SEARCHABLE.filter(p => {
+    const div = document.createElement("div"); div.innerHTML = PAGES[p]();
+    return div.textContent.toLowerCase().includes(term);
+  });
+  return `<h1>Search results for “${esc(q)}”</h1>` + (hits.length
+    ? `<ul id="results">${hits.map(p => `<li><a href="#${p}">${p === "/" ? "Home" : p.slice(1)}</a></li>`).join("")}</ul>`
+    : `<p id="noresults">No results. Try “shipping” or “returns”.</p>`);
+}
+
+// ---------------------------------------------------------------- router
+function route(initial) {
+  const h = location.hash.slice(1) || "/";
+  const [path, query] = h.split("?");
+  const main = document.getElementById("main");
+  if (path === "/search") main.innerHTML = searchPage(new URLSearchParams(query || "").get("q") || "");
+  else if (PAGES[path]) main.innerHTML = PAGES[path]();
+  else main.innerHTML = `<h1>Page not found</h1><p><a href="#/">Go home</a></p>`;
+  document.title = (main.querySelector("h1")?.textContent || "Page") + " — [STORE NAME] prototype";
+  renderCount();
+  bind();
+  if (!initial) { main.focus({ preventScroll: true }); window.scrollTo(0, 0); }  // keep skip link first on page load
+}
+
+function bind() {
+  const add = document.getElementById("addform");
+  if (add) add.addEventListener("submit", e => {
+    e.preventDefault();
+    const err = document.getElementById("qtyerr");
+    const sel = add.querySelector('input[name="variant"]:checked');
+    const q = Number(document.getElementById("qty").value);
+    if (!sel) { err.textContent = "Choose an option."; return; }
+    if (variant(sel.value).stock === "out") { err.textContent = "That option is out of stock."; return; }
+    if (!Number.isInteger(q) || q < 1 || q > MAX_QTY) { err.textContent = `Enter a whole number from 1 to ${MAX_QTY}.`; return; }
+    const line = cart.find(l => l.variantId === sel.value);
+    const newQty = (line ? line.qty : 0) + q;
+    if (newQty > MAX_QTY) { err.textContent = `Maximum ${MAX_QTY} per option.`; return; }
+    if (line) line.qty = newQty; else cart.push({ variantId: sel.value, qty: q });
+    err.textContent = "";
+    renderCount();
+    announce(`Added ${q} to cart. Cart has ${totals().items} items.`);
+  });
+  document.querySelectorAll("[data-act]").forEach(b => b.addEventListener("click", () => {
+    const l = cart.find(x => x.variantId === b.dataset.v);
+    if (!l) return;
+    if (b.dataset.act === "inc" && l.qty < MAX_QTY) l.qty++;
+    if (b.dataset.act === "dec") l.qty--;
+    if (b.dataset.act === "rm" || l.qty <= 0) cart = cart.filter(x => x !== l);
+    route();
+    announce(`Cart updated. Total ${money(totals().total)}.`);
+  }));
+  const co = document.getElementById("checkoutform");
+  if (co) co.addEventListener("submit", e => {
+    e.preventDefault();
+    const checks = [
+      ["email", v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v), "Enter a valid email address."],
+      ["fullname", v => v.trim().length >= 2, "Enter your name."],
+      ["zip", v => /^\d{5}(-\d{4})?$/.test(v.trim()), "Enter a 5-digit US ZIP code."]
+    ];
+    let bad = 0, first = null;
+    for (const [id, ok, msg] of checks) {
+      const el = document.getElementById(id), ee = document.getElementById(id + "-e");
+      const good = ok(el.value);
+      ee.textContent = good ? "" : msg;
+      el.setAttribute("aria-invalid", good ? "false" : "true");
+      if (!good) { bad++; first = first || el; }
+    }
+    const terms = document.getElementById("terms");
+    document.getElementById("terms-e").textContent = terms.checked ? "" : "Please confirm you've read the policies.";
+    if (!terms.checked) { bad++; first = first || terms; }
+    document.getElementById("formerr").textContent = bad ? `Please fix ${bad} field${bad > 1 ? "s" : ""}.` : "";
+    if (bad) { first.focus(); return; }
+    const t = totals();
+    lastOrder = { ref: "MOCK-" + String(Date.now()).slice(-6), items: t.items, total: t.total };
+    cart = [];
+    location.hash = "#/confirmation";
+  });
+}
+
+document.getElementById("searchform").addEventListener("submit", e => {
+  e.preventDefault();
+  location.hash = "#/search?q=" + encodeURIComponent(document.getElementById("q").value);
+});
+window.addEventListener("hashchange", () => route(false));
+route(true);
+</script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+# FICTIONAL TEST DATA ONLY - anonymous IDs, no personal data
+case_id,event_id,timestamp,status,deadline,category,supplier_id,evidence_flags
+C001,E001,2026-02-25T10:00,payment_reported,2026-03-10,,SUP1,
+C001,E002,2026-02-26T10:00,supplier_accepted,,,SUP1,
+C001,E003,2026-02-27T10:00,carrier_possession,,,SUP1,
+C001,E004,2026-03-01T10:00,delivered,,,SUP1,

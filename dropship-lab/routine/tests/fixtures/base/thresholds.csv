@@ -1,0 +1,9 @@
+# FICTIONAL TEST DATA ONLY
+name,scope,value,currency,valid_from,valid_to,source,status
+max_ad_spend_cumulative,test,500,USD,2026-01-01,2026-12-31,fixture,approved
+max_daily_ad_spend,test,150,USD,2026-01-01,2026-12-31,fixture,approved
+max_test_loss,test,400,USD,2026-01-01,2026-12-31,fixture,approved
+max_stock_age_days,test,7,,2026-01-01,2026-12-31,fixture,approved
+max_cost_increase_pct,test,5,,2026-01-01,2026-12-31,fixture,approved
+min_contribution_per_order,test,5,USD,2026-01-01,2026-12-31,fixture,approved
+acceptance_sla_days,test,2,,2026-01-01,2026-12-31,fixture,approved

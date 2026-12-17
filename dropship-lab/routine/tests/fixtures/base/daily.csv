@@ -1,0 +1,6 @@
+# FICTIONAL TEST DATA ONLY - not business evidence
+date,market,currency,channel,level,sessions,carts,checkout_starts,completed_checkouts,valid_orders,new_customers,gross_sales,discounts,shipping_collected,taxes,refunds,refund_basis,chargebacks,variable_costs,ad_spend,fixed_expenses,payouts,source_report
+2026-03-01,US,USD,ALL,total,400,30,16,8,8,8,280.00,20.00,0.00,18.00,0.00,separate,0,120.00,90.00,1.30,150.00,store_export_0301
+2026-03-01,US,USD,meta,channel,300,22,12,6,6,6,210.00,15.00,0.00,13.50,0.00,separate,0,90.00,90.00,0.00,0.00,store_export_0301
+2026-03-01,US,USD,organic,channel,100,8,4,2,2,2,70.00,5.00,0.00,4.50,0.00,separate,0,30.00,0.00,0.00,0.00,store_export_0301
+2026-03-02,US,USD,ALL,total,500,40,20,10,10,9,350.00,0.00,0.00,22.00,35.00,separate,0,150.00,100.00,1.30,200.00,store_export_0302

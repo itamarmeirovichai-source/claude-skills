@@ -1,0 +1,4 @@
+# FICTIONAL TEST DATA ONLY
+sku,currency,price,ship_charged,fee_rate,fee_fixed,other_var,expected_loss
+SKU-A,USD,35.00,0.00,0.029,0.30,0.50,2.00
+SKU-B,USD,29.00,0.00,0.029,0.30,0.50,2.00
